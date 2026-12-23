@@ -1,0 +1,38 @@
+{
+ "seller_name": "जानकी मिठाई भण्डार",
+ "seller_pan": "503329327",
+ "buyer_name": "मीना राई",
+ "buyer_pan": "106147574",
+ "bill_number": "7027",
+ "date_bs": "2081-06-06",
+ "items": [
+  {
+   "description": "झोला",
+   "quantity": "10",
+   "rate": "992.00",
+   "amount": "9920.00"
+  },
+  {
+   "description": "घिउ",
+   "quantity": "18",
+   "rate": "1149.00",
+   "amount": "20682.00"
+  },
+  {
+   "description": "प्लास्टिक बाल्टी",
+   "quantity": "6",
+   "rate": "284.00",
+   "amount": "1704.00"
+  }
+ ],
+ "subtotal": "32306.00",
+ "discount": "50.00",
+ "taxable": "32256.00",
+ "vat": "4193.28",
+ "total": "36449.28",
+ "_about": {
+  "layout": "A",
+  "font": "Mangal",
+  "condition": "hard"
+ }
+}

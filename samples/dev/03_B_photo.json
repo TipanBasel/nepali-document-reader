@@ -1,0 +1,44 @@
+{
+ "seller_name": "हिमाल इलेक्ट्रोनिक्स",
+ "seller_pan": "615525176",
+ "buyer_name": "राम बहादुर थापा",
+ "buyer_pan": "275218276",
+ "bill_number": "2360",
+ "date_bs": "2081-12-08",
+ "items": [
+  {
+   "description": "सिमेन्ट",
+   "quantity": "25",
+   "rate": "773.00",
+   "amount": "19325.00"
+  },
+  {
+   "description": "कापी",
+   "quantity": "14",
+   "rate": "61.00",
+   "amount": "854.00"
+  },
+  {
+   "description": "चिनी",
+   "quantity": "7",
+   "rate": "91.00",
+   "amount": "637.00"
+  },
+  {
+   "description": "कलम",
+   "quantity": "19",
+   "rate": "21.00",
+   "amount": "399.00"
+  }
+ ],
+ "subtotal": "21215.00",
+ "discount": null,
+ "taxable": "21215.00",
+ "vat": "2757.95",
+ "total": "23972.95",
+ "_about": {
+  "layout": "B",
+  "font": "Kokila",
+  "condition": "photo"
+ }
+}

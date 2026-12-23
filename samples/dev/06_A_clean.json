@@ -1,0 +1,44 @@
+{
+ "seller_name": "श्री गणेश किराना पसल",
+ "seller_pan": "573894804",
+ "buyer_name": "एभरेष्ट स्कुल",
+ "buyer_pan": "163814553",
+ "bill_number": "9520",
+ "date_bs": "2081-03-14",
+ "items": [
+  {
+   "description": "कलम",
+   "quantity": "13",
+   "rate": "22.00",
+   "amount": "286.00"
+  },
+  {
+   "description": "पङ्खा",
+   "quantity": "11",
+   "rate": "2342.00",
+   "amount": "25762.00"
+  },
+  {
+   "description": "किताब",
+   "quantity": "21",
+   "rate": "446.00",
+   "amount": "9366.00"
+  },
+  {
+   "description": "चामल",
+   "quantity": "2",
+   "rate": "1849.00",
+   "amount": "3698.00"
+  }
+ ],
+ "subtotal": "39112.00",
+ "discount": "50.00",
+ "taxable": "39062.00",
+ "vat": "5078.06",
+ "total": "44140.06",
+ "_about": {
+  "layout": "A",
+  "font": "Kokila",
+  "condition": "clean"
+ }
+}

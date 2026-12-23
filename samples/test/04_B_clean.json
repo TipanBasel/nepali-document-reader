@@ -1,0 +1,32 @@
+{
+ "seller_name": "नमुना ट्रेडर्स",
+ "seller_pan": "330079019",
+ "buyer_name": "सीता शर्मा",
+ "buyer_pan": "298243825",
+ "bill_number": "8056",
+ "date_bs": "2081-02-02",
+ "items": [
+  {
+   "description": "तेल",
+   "quantity": "1",
+   "rate": "267.00",
+   "amount": "267.00"
+  },
+  {
+   "description": "पङ्खा",
+   "quantity": "20",
+   "rate": "2352.00",
+   "amount": "47040.00"
+  }
+ ],
+ "subtotal": "47307.00",
+ "discount": null,
+ "taxable": "47307.00",
+ "vat": "6149.91",
+ "total": "53456.91",
+ "_about": {
+  "layout": "B",
+  "font": "Kokila",
+  "condition": "clean"
+ }
+}

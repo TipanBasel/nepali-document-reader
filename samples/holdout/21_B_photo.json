@@ -1,0 +1,44 @@
+{
+ "seller_name": "मेची ट्रेड सेन्टर",
+ "seller_pan": "471978647",
+ "buyer_name": "दीपक चौधरी",
+ "buyer_pan": "102609501",
+ "bill_number": "2188",
+ "date_bs": "2081-09-19",
+ "items": [
+  {
+   "description": "मह",
+   "quantity": "23",
+   "rate": "869.00",
+   "amount": "19987.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "21",
+   "rate": "99.00",
+   "amount": "2079.00"
+  },
+  {
+   "description": "जुत्ता",
+   "quantity": "11",
+   "rate": "1952.00",
+   "amount": "21472.00"
+  },
+  {
+   "description": "मिठाई",
+   "quantity": "18",
+   "rate": "646.00",
+   "amount": "11628.00"
+  }
+ ],
+ "subtotal": "55166.00",
+ "discount": "50.00",
+ "taxable": "55116.00",
+ "vat": "7165.08",
+ "total": "62281.08",
+ "_about": {
+  "layout": "B",
+  "font": "Mangal",
+  "condition": "photo"
+ }
+}

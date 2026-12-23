@@ -1,0 +1,50 @@
+{
+ "seller_name": "फेवा सप्लायर्स",
+ "seller_pan": "429945726",
+ "buyer_name": "नमुना प्रा. लि.",
+ "buyer_pan": "130603966",
+ "bill_number": "9156",
+ "date_bs": "2081-04-19",
+ "items": [
+  {
+   "description": "चिया पत्ती",
+   "quantity": "6",
+   "rate": "325.00",
+   "amount": "1950.00"
+  },
+  {
+   "description": "चामल",
+   "quantity": "23",
+   "rate": "1856.00",
+   "amount": "42688.00"
+  },
+  {
+   "description": "रङ",
+   "quantity": "2",
+   "rate": "1232.00",
+   "amount": "2464.00"
+  },
+  {
+   "description": "तेल",
+   "quantity": "4",
+   "rate": "270.00",
+   "amount": "1080.00"
+  },
+  {
+   "description": "कम्बल",
+   "quantity": "2",
+   "rate": "1677.00",
+   "amount": "3354.00"
+  }
+ ],
+ "subtotal": "51536.00",
+ "discount": "50.00",
+ "taxable": "51486.00",
+ "vat": "6693.18",
+ "total": "58179.18",
+ "_about": {
+  "layout": "B",
+  "font": "Utsaah",
+  "condition": "photo"
+ }
+}

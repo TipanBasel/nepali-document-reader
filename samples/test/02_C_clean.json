@@ -1,0 +1,38 @@
+{
+ "seller_name": "अन्नपूर्ण हार्डवेयर",
+ "seller_pan": "495886372",
+ "buyer_name": "नमुना प्रा. लि.",
+ "buyer_pan": "289567735",
+ "bill_number": "8140",
+ "date_bs": "2082-09-20",
+ "items": [
+  {
+   "description": "रङ",
+   "quantity": "15",
+   "rate": "1241.00",
+   "amount": "18615.00"
+  },
+  {
+   "description": "बत्ती",
+   "quantity": "21",
+   "rate": "142.00",
+   "amount": "2982.00"
+  },
+  {
+   "description": "तार",
+   "quantity": "3",
+   "rate": "80.00",
+   "amount": "240.00"
+  }
+ ],
+ "subtotal": "21837.00",
+ "discount": "50.00",
+ "taxable": "21787.00",
+ "vat": "2832.31",
+ "total": "24619.31",
+ "_about": {
+  "layout": "C",
+  "font": "Nirmala UI",
+  "condition": "clean"
+ }
+}

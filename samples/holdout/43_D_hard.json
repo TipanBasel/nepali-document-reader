@@ -1,0 +1,56 @@
+{
+ "seller_name": "शुभलाभ जुत्ता घर",
+ "seller_pan": "506882764",
+ "buyer_name": "दीपक चौधरी",
+ "buyer_pan": "242621113",
+ "bill_number": "4532",
+ "date_bs": "2081-08-25",
+ "items": [
+  {
+   "description": "ऐना",
+   "quantity": "3",
+   "rate": "768.00",
+   "amount": "2304.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "18",
+   "rate": "416.00",
+   "amount": "7488.00"
+  },
+  {
+   "description": "जुत्ता",
+   "quantity": "21",
+   "rate": "1945.00",
+   "amount": "40845.00"
+  },
+  {
+   "description": "टेबल",
+   "quantity": "1",
+   "rate": "5398.00",
+   "amount": "5398.00"
+  },
+  {
+   "description": "प्लास्टिक बाल्टी",
+   "quantity": "13",
+   "rate": "283.00",
+   "amount": "3679.00"
+  },
+  {
+   "description": "ढोका",
+   "quantity": "13",
+   "rate": "8206.00",
+   "amount": "106678.00"
+  }
+ ],
+ "subtotal": "166392.00",
+ "discount": null,
+ "taxable": "166392.00",
+ "vat": "21630.96",
+ "total": "188022.96",
+ "_about": {
+  "layout": "D",
+  "font": "Nirmala UI",
+  "condition": "hard"
+ }
+}

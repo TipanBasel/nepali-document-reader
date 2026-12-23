@@ -1,0 +1,38 @@
+{
+ "seller_name": "मेची ट्रेड सेन्टर",
+ "seller_pan": "310976171",
+ "buyer_name": "दीपक चौधरी",
+ "buyer_pan": "181069407",
+ "bill_number": "7410",
+ "date_bs": "2081-05-29",
+ "items": [
+  {
+   "description": "प्लास्टिक बाल्टी",
+   "quantity": "21",
+   "rate": "289.00",
+   "amount": "6069.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "3",
+   "rate": "421.00",
+   "amount": "1263.00"
+  },
+  {
+   "description": "टेबल",
+   "quantity": "19",
+   "rate": "5396.00",
+   "amount": "102524.00"
+  }
+ ],
+ "subtotal": "109856.00",
+ "discount": "50.00",
+ "taxable": "109806.00",
+ "vat": "14274.78",
+ "total": "124080.78",
+ "_about": {
+  "layout": "A",
+  "font": "Nirmala UI",
+  "condition": "hard"
+ }
+}

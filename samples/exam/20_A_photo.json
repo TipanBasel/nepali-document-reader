@@ -1,0 +1,38 @@
+{
+ "seller_name": "शुभलाभ जुत्ता घर",
+ "seller_pan": "536919813",
+ "buyer_name": "मीना राई",
+ "buyer_pan": "136537831",
+ "bill_number": "2617",
+ "date_bs": "2082-11-21",
+ "items": [
+  {
+   "description": "टेबल",
+   "quantity": "9",
+   "rate": "5399.00",
+   "amount": "48591.00"
+  },
+  {
+   "description": "ऐना",
+   "quantity": "25",
+   "rate": "757.00",
+   "amount": "18925.00"
+  },
+  {
+   "description": "मिठाई",
+   "quantity": "6",
+   "rate": "649.00",
+   "amount": "3894.00"
+  }
+ ],
+ "subtotal": "71410.00",
+ "discount": null,
+ "taxable": "71410.00",
+ "vat": "9283.30",
+ "total": "80693.30",
+ "_about": {
+  "layout": "A",
+  "font": "Nirmala UI",
+  "condition": "photo"
+ }
+}

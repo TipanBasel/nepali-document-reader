@@ -1,0 +1,44 @@
+{
+ "seller_name": "जानकी मिठाई भण्डार",
+ "seller_pan": "525118376",
+ "buyer_name": "मीना राई",
+ "buyer_pan": "229527141",
+ "bill_number": "2522",
+ "date_bs": "2081-03-14",
+ "items": [
+  {
+   "description": "ऐना",
+   "quantity": "24",
+   "rate": "766.00",
+   "amount": "18384.00"
+  },
+  {
+   "description": "ढोका",
+   "quantity": "12",
+   "rate": "8201.00",
+   "amount": "98412.00"
+  },
+  {
+   "description": "घिउ",
+   "quantity": "23",
+   "rate": "1143.00",
+   "amount": "26289.00"
+  },
+  {
+   "description": "कुर्सी",
+   "quantity": "16",
+   "rate": "2198.00",
+   "amount": "35168.00"
+  }
+ ],
+ "subtotal": "178253.00",
+ "discount": "100.00",
+ "taxable": "178153.00",
+ "vat": "23159.89",
+ "total": "201312.89",
+ "_about": {
+  "layout": "D",
+  "font": "Mangal",
+  "condition": "hard"
+ }
+}

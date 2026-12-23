@@ -1,0 +1,44 @@
+{
+ "seller_name": "मेची ट्रेड सेन्टर",
+ "seller_pan": "370861173",
+ "buyer_name": "मीना राई",
+ "buyer_pan": "146793762",
+ "bill_number": "8969",
+ "date_bs": "2081-10-17",
+ "items": [
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "15",
+   "rate": "102.00",
+   "amount": "1530.00"
+  },
+  {
+   "description": "प्लास्टिक बाल्टी",
+   "quantity": "11",
+   "rate": "293.00",
+   "amount": "3223.00"
+  },
+  {
+   "description": "जुत्ता",
+   "quantity": "11",
+   "rate": "1953.00",
+   "amount": "21483.00"
+  },
+  {
+   "description": "ऐना",
+   "quantity": "18",
+   "rate": "764.00",
+   "amount": "13752.00"
+  }
+ ],
+ "subtotal": "39988.00",
+ "discount": "100.00",
+ "taxable": "39888.00",
+ "vat": "5185.44",
+ "total": "45073.44",
+ "_about": {
+  "layout": "A",
+  "font": "Mangal",
+  "condition": "photo"
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "seller_name": "जानकी मिठाई भण्डार",
+ "seller_pan": "384519062",
+ "buyer_name": "सरस्वती भट्टराई",
+ "buyer_pan": "224311144",
+ "bill_number": "2942",
+ "date_bs": "2082-04-24",
+ "items": [
+  {
+   "description": "प्लास्टिक बाल्टी",
+   "quantity": "18",
+   "rate": "284.00",
+   "amount": "5112.00"
+  },
+  {
+   "description": "मह",
+   "quantity": "22",
+   "rate": "883.00",
+   "amount": "19426.00"
+  }
+ ],
+ "subtotal": "24538.00",
+ "discount": "100.00",
+ "taxable": "24438.00",
+ "vat": "3176.94",
+ "total": "27614.94",
+ "_about": {
+  "layout": "C",
+  "font": "Kokila",
+  "condition": "clean"
+ }
+}

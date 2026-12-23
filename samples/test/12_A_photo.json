@@ -1,0 +1,32 @@
+{
+ "seller_name": "जनता कपडा पसल",
+ "seller_pan": "581695217",
+ "buyer_name": "हरि प्रसाद अधिकारी",
+ "buyer_pan": "222038013",
+ "bill_number": "3249",
+ "date_bs": "2082-12-07",
+ "items": [
+  {
+   "description": "कापी",
+   "quantity": "16",
+   "rate": "60.00",
+   "amount": "960.00"
+  },
+  {
+   "description": "कम्बल",
+   "quantity": "13",
+   "rate": "1675.00",
+   "amount": "21775.00"
+  }
+ ],
+ "subtotal": "22735.00",
+ "discount": null,
+ "taxable": "22735.00",
+ "vat": "2955.55",
+ "total": "25690.55",
+ "_about": {
+  "layout": "A",
+  "font": "Nirmala UI",
+  "condition": "photo"
+ }
+}

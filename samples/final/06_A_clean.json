@@ -1,0 +1,44 @@
+{
+ "seller_name": "हिमाल इलेक्ट्रोनिक्स",
+ "seller_pan": "483911463",
+ "buyer_name": "हरि प्रसाद अधिकारी",
+ "buyer_pan": "249756146",
+ "bill_number": "159",
+ "date_bs": "2082-01-16",
+ "items": [
+  {
+   "description": "चामल",
+   "quantity": "20",
+   "rate": "1841.00",
+   "amount": "36820.00"
+  },
+  {
+   "description": "पङ्खा",
+   "quantity": "1",
+   "rate": "2357.00",
+   "amount": "2357.00"
+  },
+  {
+   "description": "चिनी",
+   "quantity": "13",
+   "rate": "93.00",
+   "amount": "1209.00"
+  },
+  {
+   "description": "सिमेन्ट",
+   "quantity": "16",
+   "rate": "779.00",
+   "amount": "12464.00"
+  }
+ ],
+ "subtotal": "52850.00",
+ "discount": null,
+ "taxable": "52850.00",
+ "vat": "6870.50",
+ "total": "59720.50",
+ "_about": {
+  "layout": "A",
+  "font": "Mangal",
+  "condition": "clean"
+ }
+}

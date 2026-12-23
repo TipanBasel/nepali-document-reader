@@ -1,0 +1,44 @@
+{
+ "seller_name": "शुभलाभ जुत्ता घर",
+ "seller_pan": "459159566",
+ "buyer_name": "दीपक चौधरी",
+ "buyer_pan": "157486673",
+ "bill_number": "358",
+ "date_bs": "2081-12-28",
+ "items": [
+  {
+   "description": "झोला",
+   "quantity": "8",
+   "rate": "983.00",
+   "amount": "7864.00"
+  },
+  {
+   "description": "प्लास्टिक बाल्टी",
+   "quantity": "16",
+   "rate": "280.00",
+   "amount": "4480.00"
+  },
+  {
+   "description": "औषधि",
+   "quantity": "14",
+   "rate": "134.00",
+   "amount": "1876.00"
+  },
+  {
+   "description": "टेबल",
+   "quantity": "10",
+   "rate": "5408.00",
+   "amount": "54080.00"
+  }
+ ],
+ "subtotal": "68300.00",
+ "discount": null,
+ "taxable": "68300.00",
+ "vat": "8879.00",
+ "total": "77179.00",
+ "_about": {
+  "layout": "C",
+  "font": "Aparajita",
+  "condition": "photo"
+ }
+}

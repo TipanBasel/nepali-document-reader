@@ -1,0 +1,50 @@
+{
+ "seller_name": "श्री गणेश किराना पसल",
+ "seller_pan": "506068737",
+ "buyer_name": "एभरेष्ट स्कुल",
+ "buyer_pan": "191936226",
+ "bill_number": "6662",
+ "date_bs": "2082-07-21",
+ "items": [
+  {
+   "description": "दाल",
+   "quantity": "13",
+   "rate": "184.00",
+   "amount": "2392.00"
+  },
+  {
+   "description": "चिनी",
+   "quantity": "2",
+   "rate": "104.00",
+   "amount": "208.00"
+  },
+  {
+   "description": "चिया पत्ती",
+   "quantity": "4",
+   "rate": "321.00",
+   "amount": "1284.00"
+  },
+  {
+   "description": "किताब",
+   "quantity": "18",
+   "rate": "456.00",
+   "amount": "8208.00"
+  },
+  {
+   "description": "तार",
+   "quantity": "11",
+   "rate": "80.00",
+   "amount": "880.00"
+  }
+ ],
+ "subtotal": "12972.00",
+ "discount": "50.00",
+ "taxable": "12922.00",
+ "vat": "1679.86",
+ "total": "14601.86",
+ "_about": {
+  "layout": "C",
+  "font": "Mangal",
+  "condition": "photo"
+ }
+}

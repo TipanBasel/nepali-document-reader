@@ -1,0 +1,32 @@
+{
+ "seller_name": "तिलिचो फर्निचर",
+ "seller_pan": "586568291",
+ "buyer_name": "विष्णु खड्का",
+ "buyer_pan": "237866043",
+ "bill_number": "4447",
+ "date_bs": "2081-03-19",
+ "items": [
+  {
+   "description": "घिउ",
+   "quantity": "17",
+   "rate": "1142.00",
+   "amount": "19414.00"
+  },
+  {
+   "description": "ढोका",
+   "quantity": "6",
+   "rate": "8192.00",
+   "amount": "49152.00"
+  }
+ ],
+ "subtotal": "68566.00",
+ "discount": null,
+ "taxable": "68566.00",
+ "vat": "8913.58",
+ "total": "77479.58",
+ "_about": {
+  "layout": "A",
+  "font": "Kokila",
+  "condition": "hard"
+ }
+}

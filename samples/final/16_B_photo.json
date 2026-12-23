@@ -1,0 +1,56 @@
+{
+ "seller_name": "हिमाल इलेक्ट्रोनिक्स",
+ "seller_pan": "571843433",
+ "buyer_name": "गीता गुरुङ",
+ "buyer_pan": "147494449",
+ "bill_number": "8394",
+ "date_bs": "2082-01-09",
+ "items": [
+  {
+   "description": "सिमेन्ट",
+   "quantity": "12",
+   "rate": "780.00",
+   "amount": "9360.00"
+  },
+  {
+   "description": "तेल",
+   "quantity": "6",
+   "rate": "256.00",
+   "amount": "1536.00"
+  },
+  {
+   "description": "साबुन",
+   "quantity": "4",
+   "rate": "36.00",
+   "amount": "144.00"
+  },
+  {
+   "description": "कलम",
+   "quantity": "20",
+   "rate": "16.00",
+   "amount": "320.00"
+  },
+  {
+   "description": "बत्ती",
+   "quantity": "16",
+   "rate": "159.00",
+   "amount": "2544.00"
+  },
+  {
+   "description": "रङ",
+   "quantity": "10",
+   "rate": "1242.00",
+   "amount": "12420.00"
+  }
+ ],
+ "subtotal": "26324.00",
+ "discount": "100.00",
+ "taxable": "26224.00",
+ "vat": "3409.12",
+ "total": "29633.12",
+ "_about": {
+  "layout": "B",
+  "font": "Kokila",
+  "condition": "photo"
+ }
+}

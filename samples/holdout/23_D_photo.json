@@ -1,0 +1,44 @@
+{
+ "seller_name": "शुभलाभ जुत्ता घर",
+ "seller_pan": "345689625",
+ "buyer_name": "ज्ञानोदय विद्यालय",
+ "buyer_pan": "198206734",
+ "bill_number": "4029",
+ "date_bs": "2081-12-28",
+ "items": [
+  {
+   "description": "जुत्ता",
+   "quantity": "4",
+   "rate": "1954.00",
+   "amount": "7816.00"
+  },
+  {
+   "description": "घिउ",
+   "quantity": "25",
+   "rate": "1157.00",
+   "amount": "28925.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "3",
+   "rate": "416.00",
+   "amount": "1248.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "19",
+   "rate": "104.00",
+   "amount": "1976.00"
+  }
+ ],
+ "subtotal": "39965.00",
+ "discount": null,
+ "taxable": "39965.00",
+ "vat": "5195.45",
+ "total": "45160.45",
+ "_about": {
+  "layout": "D",
+  "font": "Mangal",
+  "condition": "photo"
+ }
+}

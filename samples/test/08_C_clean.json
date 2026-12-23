@@ -1,0 +1,32 @@
+{
+ "seller_name": "श्री गणेश किराना पसल",
+ "seller_pan": "562133966",
+ "buyer_name": "गीता गुरुङ",
+ "buyer_pan": "129521620",
+ "bill_number": "2084",
+ "date_bs": "2082-01-21",
+ "items": [
+  {
+   "description": "रङ",
+   "quantity": "1",
+   "rate": "1249.00",
+   "amount": "1249.00"
+  },
+  {
+   "description": "चामल",
+   "quantity": "16",
+   "rate": "1849.00",
+   "amount": "29584.00"
+  }
+ ],
+ "subtotal": "30833.00",
+ "discount": "50.00",
+ "taxable": "30783.00",
+ "vat": "4001.79",
+ "total": "34784.79",
+ "_about": {
+  "layout": "C",
+  "font": "Mangal",
+  "condition": "clean"
+ }
+}

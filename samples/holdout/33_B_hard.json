@@ -1,0 +1,32 @@
+{
+ "seller_name": "शुभलाभ जुत्ता घर",
+ "seller_pan": "483252626",
+ "buyer_name": "मीना राई",
+ "buyer_pan": "112182046",
+ "bill_number": "3801",
+ "date_bs": "2082-07-02",
+ "items": [
+  {
+   "description": "जुत्ता",
+   "quantity": "8",
+   "rate": "1948.00",
+   "amount": "15584.00"
+  },
+  {
+   "description": "ढोका",
+   "quantity": "17",
+   "rate": "8201.00",
+   "amount": "139417.00"
+  }
+ ],
+ "subtotal": "155001.00",
+ "discount": null,
+ "taxable": "155001.00",
+ "vat": "20150.13",
+ "total": "175151.13",
+ "_about": {
+  "layout": "B",
+  "font": "Mangal",
+  "condition": "hard"
+ }
+}

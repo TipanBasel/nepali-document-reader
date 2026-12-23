@@ -1,0 +1,32 @@
+{
+ "seller_name": "हिमाल इलेक्ट्रोनिक्स",
+ "seller_pan": "349298556",
+ "buyer_name": "एभरेष्ट स्कुल",
+ "buyer_pan": "202889229",
+ "bill_number": "5676",
+ "date_bs": "2081-06-06",
+ "items": [
+  {
+   "description": "कापी",
+   "quantity": "14",
+   "rate": "60.00",
+   "amount": "840.00"
+  },
+  {
+   "description": "तार",
+   "quantity": "4",
+   "rate": "80.00",
+   "amount": "320.00"
+  }
+ ],
+ "subtotal": "1160.00",
+ "discount": "100.00",
+ "taxable": "1060.00",
+ "vat": "137.80",
+ "total": "1197.80",
+ "_about": {
+  "layout": "A",
+  "font": "Nirmala UI",
+  "condition": "clean"
+ }
+}

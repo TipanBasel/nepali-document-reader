@@ -1,0 +1,38 @@
+{
+ "seller_name": "सगरमाथा स्टेशनरी",
+ "seller_pan": "451290716",
+ "buyer_name": "सीता शर्मा",
+ "buyer_pan": "162998843",
+ "bill_number": "724",
+ "date_bs": "2082-03-05",
+ "items": [
+  {
+   "description": "चिनी",
+   "quantity": "19",
+   "rate": "86.00",
+   "amount": "1634.00"
+  },
+  {
+   "description": "कापी",
+   "quantity": "16",
+   "rate": "64.00",
+   "amount": "1024.00"
+  },
+  {
+   "description": "तेल",
+   "quantity": "19",
+   "rate": "274.00",
+   "amount": "5206.00"
+  }
+ ],
+ "subtotal": "7864.00",
+ "discount": "100.00",
+ "taxable": "7764.00",
+ "vat": "1009.32",
+ "total": "8773.32",
+ "_about": {
+  "layout": "A",
+  "font": "Nirmala UI",
+  "condition": "hard"
+ }
+}

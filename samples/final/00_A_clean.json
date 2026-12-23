@@ -1,0 +1,56 @@
+{
+ "seller_name": "फेवा सप्लायर्स",
+ "seller_pan": "446573739",
+ "buyer_name": "हरि प्रसाद अधिकारी",
+ "buyer_pan": "150550990",
+ "bill_number": "6516",
+ "date_bs": "2082-07-11",
+ "items": [
+  {
+   "description": "किताब",
+   "quantity": "8",
+   "rate": "452.00",
+   "amount": "3616.00"
+  },
+  {
+   "description": "कापी",
+   "quantity": "12",
+   "rate": "66.00",
+   "amount": "792.00"
+  },
+  {
+   "description": "चिनी",
+   "quantity": "24",
+   "rate": "91.00",
+   "amount": "2184.00"
+  },
+  {
+   "description": "सिमेन्ट",
+   "quantity": "20",
+   "rate": "775.00",
+   "amount": "15500.00"
+  },
+  {
+   "description": "बत्ती",
+   "quantity": "21",
+   "rate": "144.00",
+   "amount": "3024.00"
+  },
+  {
+   "description": "पङ्खा",
+   "quantity": "2",
+   "rate": "2355.00",
+   "amount": "4710.00"
+  }
+ ],
+ "subtotal": "29826.00",
+ "discount": null,
+ "taxable": "29826.00",
+ "vat": "3877.38",
+ "total": "33703.38",
+ "_about": {
+  "layout": "A",
+  "font": "Nirmala UI",
+  "condition": "clean"
+ }
+}

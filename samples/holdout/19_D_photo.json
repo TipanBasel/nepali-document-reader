@@ -1,0 +1,56 @@
+{
+ "seller_name": "मेची ट्रेड सेन्टर",
+ "seller_pan": "567867857",
+ "buyer_name": "ज्ञानोदय विद्यालय",
+ "buyer_pan": "115577587",
+ "bill_number": "6845",
+ "date_bs": "2082-03-10",
+ "items": [
+  {
+   "description": "घिउ",
+   "quantity": "25",
+   "rate": "1158.00",
+   "amount": "28950.00"
+  },
+  {
+   "description": "ढोका",
+   "quantity": "7",
+   "rate": "8196.00",
+   "amount": "57372.00"
+  },
+  {
+   "description": "कुर्सी",
+   "quantity": "1",
+   "rate": "2202.00",
+   "amount": "2202.00"
+  },
+  {
+   "description": "प्लास्टिक बाल्टी",
+   "quantity": "8",
+   "rate": "277.00",
+   "amount": "2216.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "10",
+   "rate": "96.00",
+   "amount": "960.00"
+  },
+  {
+   "description": "मह",
+   "quantity": "15",
+   "rate": "868.00",
+   "amount": "13020.00"
+  }
+ ],
+ "subtotal": "104720.00",
+ "discount": "100.00",
+ "taxable": "104620.00",
+ "vat": "13600.60",
+ "total": "118220.60",
+ "_about": {
+  "layout": "D",
+  "font": "Nirmala UI",
+  "condition": "photo"
+ }
+}

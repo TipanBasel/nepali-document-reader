@@ -1,0 +1,38 @@
+{
+ "seller_name": "श्री गणेश किराना पसल",
+ "seller_pan": "317200919",
+ "buyer_name": "राम बहादुर थापा",
+ "buyer_pan": "258350314",
+ "bill_number": "8411",
+ "date_bs": "2081-06-15",
+ "items": [
+  {
+   "description": "चिनी",
+   "quantity": "8",
+   "rate": "99.00",
+   "amount": "792.00"
+  },
+  {
+   "description": "तार",
+   "quantity": "13",
+   "rate": "93.00",
+   "amount": "1209.00"
+  },
+  {
+   "description": "कापी",
+   "quantity": "8",
+   "rate": "51.00",
+   "amount": "408.00"
+  }
+ ],
+ "subtotal": "2409.00",
+ "discount": null,
+ "taxable": "2409.00",
+ "vat": "313.17",
+ "total": "2722.17",
+ "_about": {
+  "layout": "A",
+  "font": "Utsaah",
+  "condition": "clean"
+ }
+}

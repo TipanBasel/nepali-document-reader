@@ -1,0 +1,56 @@
+{
+ "seller_name": "नमुना ट्रेडर्स",
+ "seller_pan": "586569423",
+ "buyer_name": "सीता शर्मा",
+ "buyer_pan": "286618443",
+ "bill_number": "606",
+ "date_bs": "2082-05-17",
+ "items": [
+  {
+   "description": "कम्बल",
+   "quantity": "18",
+   "rate": "1671.00",
+   "amount": "30078.00"
+  },
+  {
+   "description": "कलम",
+   "quantity": "24",
+   "rate": "23.00",
+   "amount": "552.00"
+  },
+  {
+   "description": "चामल",
+   "quantity": "2",
+   "rate": "1848.00",
+   "amount": "3696.00"
+  },
+  {
+   "description": "साबुन",
+   "quantity": "2",
+   "rate": "44.00",
+   "amount": "88.00"
+  },
+  {
+   "description": "चिया पत्ती",
+   "quantity": "24",
+   "rate": "323.00",
+   "amount": "7752.00"
+  },
+  {
+   "description": "तेल",
+   "quantity": "19",
+   "rate": "272.00",
+   "amount": "5168.00"
+  }
+ ],
+ "subtotal": "47334.00",
+ "discount": null,
+ "taxable": "47334.00",
+ "vat": "6153.42",
+ "total": "53487.42",
+ "_about": {
+  "layout": "A",
+  "font": "Mangal",
+  "condition": "hard"
+ }
+}

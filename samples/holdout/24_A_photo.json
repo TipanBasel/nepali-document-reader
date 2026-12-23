@@ -1,0 +1,44 @@
+{
+ "seller_name": "बागमती मेडिकल हल",
+ "seller_pan": "434150981",
+ "buyer_name": "मीना राई",
+ "buyer_pan": "209360295",
+ "bill_number": "2417",
+ "date_bs": "2082-02-25",
+ "items": [
+  {
+   "description": "छाता",
+   "quantity": "25",
+   "rate": "426.00",
+   "amount": "10650.00"
+  },
+  {
+   "description": "जुत्ता",
+   "quantity": "18",
+   "rate": "1948.00",
+   "amount": "35064.00"
+  },
+  {
+   "description": "टेबल",
+   "quantity": "8",
+   "rate": "5409.00",
+   "amount": "43272.00"
+  },
+  {
+   "description": "कुर्सी",
+   "quantity": "21",
+   "rate": "2199.00",
+   "amount": "46179.00"
+  }
+ ],
+ "subtotal": "135165.00",
+ "discount": null,
+ "taxable": "135165.00",
+ "vat": "17571.45",
+ "total": "152736.45",
+ "_about": {
+  "layout": "A",
+  "font": "Aparajita",
+  "condition": "photo"
+ }
+}

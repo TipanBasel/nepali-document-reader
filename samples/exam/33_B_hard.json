@@ -1,0 +1,32 @@
+{
+ "seller_name": "तिलिचो फर्निचर",
+ "seller_pan": "358928247",
+ "buyer_name": "विष्णु खड्का",
+ "buyer_pan": "223058133",
+ "bill_number": "4662",
+ "date_bs": "2082-02-25",
+ "items": [
+  {
+   "description": "मिठाई",
+   "quantity": "13",
+   "rate": "638.00",
+   "amount": "8294.00"
+  },
+  {
+   "description": "ऐना",
+   "quantity": "3",
+   "rate": "753.00",
+   "amount": "2259.00"
+  }
+ ],
+ "subtotal": "10553.00",
+ "discount": null,
+ "taxable": "10553.00",
+ "vat": "1371.89",
+ "total": "11924.89",
+ "_about": {
+  "layout": "B",
+  "font": "Sanskrit Text",
+  "condition": "hard"
+ }
+}

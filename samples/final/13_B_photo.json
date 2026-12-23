@@ -1,0 +1,50 @@
+{
+ "seller_name": "हिमाल इलेक्ट्रोनिक्स",
+ "seller_pan": "324361897",
+ "buyer_name": "एभरेष्ट स्कुल",
+ "buyer_pan": "132787300",
+ "bill_number": "7971",
+ "date_bs": "2081-07-29",
+ "items": [
+  {
+   "description": "चामल",
+   "quantity": "12",
+   "rate": "1851.00",
+   "amount": "22212.00"
+  },
+  {
+   "description": "तेल",
+   "quantity": "4",
+   "rate": "262.00",
+   "amount": "1048.00"
+  },
+  {
+   "description": "कम्बल",
+   "quantity": "17",
+   "rate": "1676.00",
+   "amount": "28492.00"
+  },
+  {
+   "description": "कापी",
+   "quantity": "16",
+   "rate": "56.00",
+   "amount": "896.00"
+  },
+  {
+   "description": "दाल",
+   "quantity": "24",
+   "rate": "188.00",
+   "amount": "4512.00"
+  }
+ ],
+ "subtotal": "57160.00",
+ "discount": "50.00",
+ "taxable": "57110.00",
+ "vat": "7424.30",
+ "total": "64534.30",
+ "_about": {
+  "layout": "B",
+  "font": "Nirmala UI",
+  "condition": "photo"
+ }
+}

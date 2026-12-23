@@ -1,0 +1,50 @@
+{
+ "seller_name": "तिलिचो फर्निचर",
+ "seller_pan": "488649520",
+ "buyer_name": "मीना राई",
+ "buyer_pan": "232836031",
+ "bill_number": "5405",
+ "date_bs": "2082-01-09",
+ "items": [
+  {
+   "description": "झोला",
+   "quantity": "13",
+   "rate": "994.00",
+   "amount": "12922.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "23",
+   "rate": "108.00",
+   "amount": "2484.00"
+  },
+  {
+   "description": "घिउ",
+   "quantity": "16",
+   "rate": "1148.00",
+   "amount": "18368.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "1",
+   "rate": "413.00",
+   "amount": "413.00"
+  },
+  {
+   "description": "प्लास्टिक बाल्टी",
+   "quantity": "8",
+   "rate": "294.00",
+   "amount": "2352.00"
+  }
+ ],
+ "subtotal": "36539.00",
+ "discount": null,
+ "taxable": "36539.00",
+ "vat": "4750.07",
+ "total": "41289.07",
+ "_about": {
+  "layout": "D",
+  "font": "Aparajita",
+  "condition": "clean"
+ }
+}

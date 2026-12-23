@@ -1,0 +1,32 @@
+{
+ "seller_name": "श्री गणेश किराना पसल",
+ "seller_pan": "591586389",
+ "buyer_name": "एभरेष्ट स्कुल",
+ "buyer_pan": "182329109",
+ "bill_number": "9108",
+ "date_bs": "2081-12-24",
+ "items": [
+  {
+   "description": "किताब",
+   "quantity": "1",
+   "rate": "447.00",
+   "amount": "447.00"
+  },
+  {
+   "description": "चिनी",
+   "quantity": "4",
+   "rate": "100.00",
+   "amount": "400.00"
+  }
+ ],
+ "subtotal": "847.00",
+ "discount": "50.00",
+ "taxable": "797.00",
+ "vat": "103.61",
+ "total": "900.61",
+ "_about": {
+  "layout": "C",
+  "font": "Utsaah",
+  "condition": "hard"
+ }
+}

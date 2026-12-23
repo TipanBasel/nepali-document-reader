@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nepali Document Reader</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Nepali Document Reader</h1>
+  <a href="/api/export.csv">Download approved bills (CSV)</a>
+  <label class="button primary" id="upload-label">Add a bill photo
+    <input type="file" id="upload" accept="image/jpeg,image/png,image/webp" multiple>
+  </label>
+</header>
+<p id="message" role="status" hidden></p>
+<div id="layout">
+  <nav aria-label="Bills"><ul id="list"></ul></nav>
+  <main>
+    <section id="empty">
+      <h2>No bill is open</h2>
+      <p>Add a photo of a <b>printed</b> Nepali bill, or choose one from the list.
+        Photos stay on this computer. Handwriting cannot be read.</p>
+    </section>
+    <section id="review" hidden>
+      <div id="photo">
+        <img id="image" alt="Cleaned photo of the bill">
+        <div id="marker" hidden></div>
+      </div>
+      <form id="form" autocomplete="off">
+        <div id="heading"><h2 id="filename"></h2><span id="status" class="badge"></span></div>
+        <p id="unreadable" hidden>This photo could not be read. It may be handwritten or blurred.
+          Please type the values, or add a clearer photo.</p>
+        <div id="fields"></div>
+        <h3>Items</h3>
+        <div class="scroll"><table>
+          <thead><tr><th>Description</th><th>Qty</th><th>Rate</th><th>Amount</th><th></th></tr></thead>
+          <tbody id="items"></tbody>
+        </table></div>
+        <button type="button" id="add-row">Add a row</button>
+        <h3>Amounts</h3>
+        <div id="amounts"></div>
+        <h3>Checks</h3>
+        <ul id="checks"></ul>
+        <div id="actions">
+          <button type="submit" class="primary">Approve</button>
+          <button type="button" id="save">Save for later</button>
+          <button type="button" id="delete" class="danger">Delete</button>
+        </div>
+      </form>
+    </section>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

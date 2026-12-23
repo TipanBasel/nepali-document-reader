@@ -1,0 +1,38 @@
+{
+ "seller_name": "सगरमाथा स्टेशनरी",
+ "seller_pan": "552183583",
+ "buyer_name": "गीता गुरुङ",
+ "buyer_pan": "273919823",
+ "bill_number": "7862",
+ "date_bs": "2081-04-22",
+ "items": [
+  {
+   "description": "चिया पत्ती",
+   "quantity": "14",
+   "rate": "311.00",
+   "amount": "4354.00"
+  },
+  {
+   "description": "पङ्खा",
+   "quantity": "7",
+   "rate": "2358.00",
+   "amount": "16506.00"
+  },
+  {
+   "description": "कम्बल",
+   "quantity": "24",
+   "rate": "1672.00",
+   "amount": "40128.00"
+  }
+ ],
+ "subtotal": "60988.00",
+ "discount": "100.00",
+ "taxable": "60888.00",
+ "vat": "7915.44",
+ "total": "68803.44",
+ "_about": {
+  "layout": "A",
+  "font": "Kokila",
+  "condition": "hard"
+ }
+}

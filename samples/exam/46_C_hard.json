@@ -1,0 +1,38 @@
+{
+ "seller_name": "तिलिचो फर्निचर",
+ "seller_pan": "593127496",
+ "buyer_name": "सरस्वती भट्टराई",
+ "buyer_pan": "287157782",
+ "bill_number": "5645",
+ "date_bs": "2081-08-10",
+ "items": [
+  {
+   "description": "प्लास्टिक बाल्टी",
+   "quantity": "3",
+   "rate": "293.00",
+   "amount": "879.00"
+  },
+  {
+   "description": "टेबल",
+   "quantity": "6",
+   "rate": "5407.00",
+   "amount": "32442.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "25",
+   "rate": "428.00",
+   "amount": "10700.00"
+  }
+ ],
+ "subtotal": "44021.00",
+ "discount": "50.00",
+ "taxable": "43971.00",
+ "vat": "5716.23",
+ "total": "49687.23",
+ "_about": {
+  "layout": "C",
+  "font": "Kokila",
+  "condition": "hard"
+ }
+}

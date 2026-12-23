@@ -1,0 +1,38 @@
+{
+ "seller_name": "श्री गणेश किराना पसल",
+ "seller_pan": "404017685",
+ "buyer_name": "एभरेष्ट स्कुल",
+ "buyer_pan": "174654293",
+ "bill_number": "3153",
+ "date_bs": "2082-11-19",
+ "items": [
+  {
+   "description": "तार",
+   "quantity": "11",
+   "rate": "88.00",
+   "amount": "968.00"
+  },
+  {
+   "description": "बत्ती",
+   "quantity": "9",
+   "rate": "144.00",
+   "amount": "1296.00"
+  },
+  {
+   "description": "किताब",
+   "quantity": "9",
+   "rate": "448.00",
+   "amount": "4032.00"
+  }
+ ],
+ "subtotal": "6296.00",
+ "discount": "100.00",
+ "taxable": "6196.00",
+ "vat": "805.48",
+ "total": "7001.48",
+ "_about": {
+  "layout": "C",
+  "font": "Nirmala UI",
+  "condition": "hard"
+ }
+}

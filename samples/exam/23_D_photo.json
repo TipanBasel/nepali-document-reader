@@ -1,0 +1,32 @@
+{
+ "seller_name": "कर्णाली अर्गानिक पसल",
+ "seller_pan": "380395318",
+ "buyer_name": "ज्ञानोदय विद्यालय",
+ "buyer_pan": "133804146",
+ "bill_number": "1026",
+ "date_bs": "2081-06-24",
+ "items": [
+  {
+   "description": "औषधि",
+   "quantity": "10",
+   "rate": "133.00",
+   "amount": "1330.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "25",
+   "rate": "411.00",
+   "amount": "10275.00"
+  }
+ ],
+ "subtotal": "11605.00",
+ "discount": null,
+ "taxable": "11605.00",
+ "vat": "1508.65",
+ "total": "13113.65",
+ "_about": {
+  "layout": "D",
+  "font": "Nirmala UI",
+  "condition": "photo"
+ }
+}

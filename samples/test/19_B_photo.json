@@ -1,0 +1,44 @@
+{
+ "seller_name": "नमुना ट्रेडर्स",
+ "seller_pan": "578620044",
+ "buyer_name": "एभरेष्ट स्कुल",
+ "buyer_pan": "248895905",
+ "bill_number": "2444",
+ "date_bs": "2081-12-14",
+ "items": [
+  {
+   "description": "सिमेन्ट",
+   "quantity": "17",
+   "rate": "781.00",
+   "amount": "13277.00"
+  },
+  {
+   "description": "कम्बल",
+   "quantity": "10",
+   "rate": "1684.00",
+   "amount": "16840.00"
+  },
+  {
+   "description": "बत्ती",
+   "quantity": "21",
+   "rate": "156.00",
+   "amount": "3276.00"
+  },
+  {
+   "description": "पङ्खा",
+   "quantity": "1",
+   "rate": "2342.00",
+   "amount": "2342.00"
+  }
+ ],
+ "subtotal": "35735.00",
+ "discount": "100.00",
+ "taxable": "35635.00",
+ "vat": "4632.55",
+ "total": "40267.55",
+ "_about": {
+  "layout": "B",
+  "font": "Mangal",
+  "condition": "photo"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "seller_name": "बागमती मेडिकल हल",
+ "seller_pan": "602066570",
+ "buyer_name": "विष्णु खड्का",
+ "buyer_pan": "115975616",
+ "bill_number": "3962",
+ "date_bs": "2081-10-17",
+ "items": [
+  {
+   "description": "मह",
+   "quantity": "5",
+   "rate": "877.00",
+   "amount": "4385.00"
+  },
+  {
+   "description": "झोला",
+   "quantity": "21",
+   "rate": "982.00",
+   "amount": "20622.00"
+  },
+  {
+   "description": "मिठाई",
+   "quantity": "4",
+   "rate": "641.00",
+   "amount": "2564.00"
+  }
+ ],
+ "subtotal": "27571.00",
+ "discount": "100.00",
+ "taxable": "27471.00",
+ "vat": "3571.23",
+ "total": "31042.23",
+ "_about": {
+  "layout": "B",
+  "font": "Aparajita",
+  "condition": "hard"
+ }
+}

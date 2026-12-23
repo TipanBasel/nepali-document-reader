@@ -1,0 +1,50 @@
+{
+ "seller_name": "फेवा सप्लायर्स",
+ "seller_pan": "479460897",
+ "buyer_name": "एभरेष्ट स्कुल",
+ "buyer_pan": "272508449",
+ "bill_number": "2669",
+ "date_bs": "2081-06-22",
+ "items": [
+  {
+   "description": "तार",
+   "quantity": "22",
+   "rate": "81.00",
+   "amount": "1782.00"
+  },
+  {
+   "description": "किताब",
+   "quantity": "24",
+   "rate": "452.00",
+   "amount": "10848.00"
+  },
+  {
+   "description": "कलम",
+   "quantity": "22",
+   "rate": "25.00",
+   "amount": "550.00"
+  },
+  {
+   "description": "रङ",
+   "quantity": "5",
+   "rate": "1240.00",
+   "amount": "6200.00"
+  },
+  {
+   "description": "सिमेन्ट",
+   "quantity": "24",
+   "rate": "772.00",
+   "amount": "18528.00"
+  }
+ ],
+ "subtotal": "37908.00",
+ "discount": "50.00",
+ "taxable": "37858.00",
+ "vat": "4921.54",
+ "total": "42779.54",
+ "_about": {
+  "layout": "B",
+  "font": "Utsaah",
+  "condition": "clean"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "seller_name": "मेची ट्रेड सेन्टर",
+ "seller_pan": "300484934",
+ "buyer_name": "सरस्वती भट्टराई",
+ "buyer_pan": "159887161",
+ "bill_number": "7968",
+ "date_bs": "2081-12-24",
+ "items": [
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "25",
+   "rate": "108.00",
+   "amount": "2700.00"
+  },
+  {
+   "description": "औषधि",
+   "quantity": "13",
+   "rate": "133.00",
+   "amount": "1729.00"
+  },
+  {
+   "description": "टेबल",
+   "quantity": "10",
+   "rate": "5394.00",
+   "amount": "53940.00"
+  },
+  {
+   "description": "जुत्ता",
+   "quantity": "1",
+   "rate": "1943.00",
+   "amount": "1943.00"
+  }
+ ],
+ "subtotal": "60312.00",
+ "discount": "50.00",
+ "taxable": "60262.00",
+ "vat": "7834.06",
+ "total": "68096.06",
+ "_about": {
+  "layout": "D",
+  "font": "Sanskrit Text",
+  "condition": "photo"
+ }
+}

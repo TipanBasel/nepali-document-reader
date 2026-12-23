@@ -1,0 +1,38 @@
+{
+ "seller_name": "लुम्बिनी पुस्तक पसल",
+ "seller_pan": "332442659",
+ "buyer_name": "सीता शर्मा",
+ "buyer_pan": "276906407",
+ "bill_number": "7017",
+ "date_bs": "2081-08-24",
+ "items": [
+  {
+   "description": "बत्ती",
+   "quantity": "18",
+   "rate": "155.00",
+   "amount": "2790.00"
+  },
+  {
+   "description": "साबुन",
+   "quantity": "25",
+   "rate": "44.00",
+   "amount": "1100.00"
+  },
+  {
+   "description": "रङ",
+   "quantity": "6",
+   "rate": "1238.00",
+   "amount": "7428.00"
+  }
+ ],
+ "subtotal": "11318.00",
+ "discount": "100.00",
+ "taxable": "11218.00",
+ "vat": "1458.34",
+ "total": "12676.34",
+ "_about": {
+  "layout": "A",
+  "font": "Utsaah",
+  "condition": "clean"
+ }
+}

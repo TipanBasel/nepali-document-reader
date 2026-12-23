@@ -1,0 +1,56 @@
+{
+ "seller_name": "सगरमाथा स्टेशनरी",
+ "seller_pan": "564665595",
+ "buyer_name": "गीता गुरुङ",
+ "buyer_pan": "118173634",
+ "bill_number": "673",
+ "date_bs": "2082-09-19",
+ "items": [
+  {
+   "description": "कापी",
+   "quantity": "13",
+   "rate": "59.00",
+   "amount": "767.00"
+  },
+  {
+   "description": "कलम",
+   "quantity": "5",
+   "rate": "26.00",
+   "amount": "130.00"
+  },
+  {
+   "description": "पङ्खा",
+   "quantity": "16",
+   "rate": "2342.00",
+   "amount": "37472.00"
+  },
+  {
+   "description": "दाल",
+   "quantity": "20",
+   "rate": "183.00",
+   "amount": "3660.00"
+  },
+  {
+   "description": "चामल",
+   "quantity": "20",
+   "rate": "1855.00",
+   "amount": "37100.00"
+  },
+  {
+   "description": "चिनी",
+   "quantity": "14",
+   "rate": "99.00",
+   "amount": "1386.00"
+  }
+ ],
+ "subtotal": "80515.00",
+ "discount": "50.00",
+ "taxable": "80465.00",
+ "vat": "10460.45",
+ "total": "90925.45",
+ "_about": {
+  "layout": "B",
+  "font": "Nirmala UI",
+  "condition": "clean"
+ }
+}

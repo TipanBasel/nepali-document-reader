@@ -1,0 +1,160 @@
+ocr 0
+holdout 00_A_clean F seller_pan | 472480553 | 472480773
+holdout 00_A_clean F subtotal | 77533.00 | 77733.00
+holdout 00_A_clean F taxable | 77533.00 | 77733.00
+holdout 00_A_clean F rate | 5394.00 | 7394.00
+holdout 00_A_clean F amount | 21576.00 | 21776.00
+holdout 00_A_clean F quantity | 25 | 27
+holdout 00_A_clean F quantity | 5 | 7
+holdout 00_A_clean F amount | 2085.00 | 2087.00
+holdout 01_B_clean F seller_name | तिलिचो फर्निचर | तिलिचो फर्निचर फर्निचर
+holdout 01_B_clean F seller_pan | 433922359 | 433922379
+holdout 01_B_clean F buyer_pan | 239492572 | 239492772
+holdout 01_B_clean F bill_number | 4385 | 4387
+holdout 01_B_clean F subtotal | 25902.00 | 27902.00
+holdout 01_B_clean F discount | 50.00 | 70.00
+holdout 01_B_clean F taxable | 25852.00 | 27872.00
+holdout 01_B_clean F rate | 415.00 | 417.00
+holdout 02_C_clean - buyer_pan | 291451019 | 291471019
+holdout 02_C_clean - bill_number | 5249 | 7249
+holdout 03_D_clean F seller_pan | 512914140 | 712914140
+holdout 03_D_clean F buyer_pan | 227994356 | 227994376
+holdout 03_D_clean F subtotal | 61086.00 | None
+holdout 03_D_clean F rate | 1957.00 | 1977.00
+holdout 03_D_clean F amount | 45011.00 | 47011.00
+holdout 03_D_clean F rate | 1151.00 | 1171.00
+holdout 07_D_clean - subtotal | 271523.00 | None
+holdout 11_D_clean - subtotal | 23346.00 | None
+holdout 12_A_clean F seller_pan | 302156916 | 302176916
+holdout 12_A_clean F rate | 998.00 | 298.00
+holdout 12_A_clean F amount | 15968.00 | 17968.00
+holdout 13_B_clean F seller_name | कर्णाली अर्गानिक पसल | कर्णाली कर्णाली अर्गानिक अर्गानिक पसल
+holdout 13_B_clean F seller_pan | 321488517 | 321488717
+holdout 13_B_clean F bill_number | 8750 | 8770
+holdout 13_B_clean F subtotal | 4450.00 | 4470.00
+holdout 13_B_clean F discount | 50.00 | 70.00
+holdout 13_B_clean F vat | 572.00 | 772.00
+holdout 13_B_clean F amount | 2588.00 | 2788.00
+holdout 13_B_clean F rate | 995.00 | 297.00
+holdout 13_B_clean F amount | 995.00 | 297.00
+holdout 14_C_clean F seller_pan | 435220217 | 437220217
+holdout 14_C_clean F buyer_pan | 294009885 | 274007887
+holdout 14_C_clean F rate | 5402.00 | 7402.00
+holdout 14_C_clean F amount | 5402.00 | 7402.00
+holdout 14_C_clean F amount | 131152.00 | 131172.00
+holdout 15_D_clean F seller_pan | 315817703 | 317817703
+holdout 15_D_clean F buyer_pan | 228579441 | 228779441
+holdout 15_D_clean F date_bs | 2082-02-25 | 2082-02-27
+holdout 15_D_clean F subtotal | 37852.00 | 37872.00
+holdout 15_D_clean F discount | 50.00 | 70.00
+holdout 15_D_clean F rate | 1955.00 | 1977.00
+holdout 15_D_clean F rate | 875.00 | 877.00
+holdout 15_D_clean F amount | 1750.00 | 1770.00
+holdout 15_D_clean F quantity | 2 | None
+holdout 15_D_clean F rate | 109.00 | 105.00
+holdout 15_D_clean F amount | 981.00 | 281.00
+holdout 18_C_photo - description | औषधि | ओषधि
+holdout 23_D_photo - subtotal | 39965.00 | None
+holdout 24_A_photo F seller_pan | 434150981 | 434170981
+holdout 24_A_photo F buyer_pan | 209360295 | 209360297
+holdout 24_A_photo F date_bs | 2082-02-25 | 2082-02-27
+holdout 24_A_photo F subtotal | 135165.00 | 135164.00
+holdout 24_A_photo F taxable | 135165.00 | 135164.00
+holdout 24_A_photo F vat | 17571.45 | 17571.47
+holdout 24_A_photo F total | 152736.45 | 172736.47
+holdout 24_A_photo F quantity | 25 | 27
+holdout 24_A_photo F amount | 10650.00 | 10670.00
+holdout 24_A_photo F rate | 5409.00 | 7409.00
+holdout 25_B_photo F seller_pan | 423623576 | 423623776
+holdout 25_B_photo F buyer_pan | 189568847 | 189768847
+holdout 25_B_photo F total | 95529.07 | 927729.07
+holdout 25_B_photo F rate | 5398.00 | 7398.00
+holdout 25_B_photo F amount | 10256.00 | 10276.00
+holdout 25_B_photo F rate | 2205.00 | 2207.00
+holdout 25_B_photo F amount | 41895.00 | 41897.00
+holdout 26_C_photo F seller_name | शुभलाभ जुत्ता घर | शभलाभ जत्ता घर
+holdout 26_C_photo F seller_pan | 459159566 | 492172766
+holdout 26_C_photo F bill_number | 358 | 378
+holdout 26_C_photo F rate | 5408.00 | 7408.00
+holdout 26_C_photo F amount | 54080.00 | 74080.00
+holdout 27_D_photo F seller_name | शुभलाभ जुत्ता घर | शभलाभ जता घर
+holdout 27_D_photo F seller_pan | 566765106 | 766767106
+holdout 27_D_photo F buyer_pan | 204457270 | 204477270
+holdout 27_D_photo F bill_number | 9937 | 2937
+holdout 27_D_photo F discount | 50.00 | 70.00
+holdout 27_D_photo F taxable | 27592.00 | 27722.00
+holdout 27_D_photo F vat | 3586.96 | 3786.26
+holdout 27_D_photo F quantity | 19 | 15
+holdout 31_D_photo - subtotal | 205179.00 | None
+holdout 32_A_hard F discount | 50.00 | 0
+holdout 33_B_hard F buyer_name | मीना राई | मौना राई
+holdout 33_B_hard F description | जुत्ता | जुता
+holdout 33_B_hard F quantity | 17 | None
+holdout 34_C_hard F buyer_pan | 178135742 | 35742
+holdout 35_D_hard - buyer_name | मीना राई | मीना
+holdout 35_D_hard - subtotal | 121267.00 | None
+holdout 35_D_hard - description | टेबल | टैबल
+holdout 36_A_hard - description | कुर्सी | फुसी
+holdout 37_B_hard F buyer_pan | 115975616 | 115575616
+holdout 37_B_hard F description | मह | मठ
+holdout 37_B_hard F quantity | 5 | 8
+holdout 38_C_hard F bill_number | 7359 | 7399
+holdout 38_C_hard F total | 83815.49 | 83815.45
+holdout 38_C_hard F description | मिठाई | कुर्सी
+holdout 38_C_hard F quantity | 3 | 24
+holdout 38_C_hard F rate | 640.00 | 2208.00
+holdout 38_C_hard F amount | 1920.00 | 52992.00
+holdout 38_C_hard F description | कुर्सी | झोला
+holdout 38_C_hard F quantity | 24 | 3
+holdout 38_C_hard F rate | 2208.00 | 228.00
+holdout 38_C_hard F amount | 52992.00 | 2254.00
+holdout 38_C_hard F description | झोला | मठ
+holdout 38_C_hard F quantity | 3 | 7
+holdout 38_C_hard F rate | 998.00 | 884.00
+holdout 38_C_hard F amount | 2994.00 | 6188.00
+holdout 38_C_hard F description | मह | घिउ
+holdout 38_C_hard F quantity | 7 | 3
+holdout 38_C_hard F rate | 884.00 | 1141.00
+holdout 38_C_hard F amount | 6188.00 | 3423.00
+holdout 38_C_hard F description | छाता | None
+holdout 38_C_hard F quantity | 16 | None
+holdout 38_C_hard F rate | 416.00 | None
+holdout 38_C_hard F amount | 6656.00 | None
+holdout 38_C_hard F description | घिउ | None
+holdout 38_C_hard F quantity | 3 | None
+holdout 38_C_hard F rate | 1141.00 | None
+holdout 38_C_hard F amount | 3423.00 | None
+holdout 39_D_hard F seller_pan | 525352799 | 525372799
+holdout 39_D_hard F subtotal | 27394.00 | 27324.00
+holdout 39_D_hard F taxable | 27294.00 | 27254.00
+holdout 39_D_hard F rate | 1158.00 | 1178.00
+holdout 39_D_hard F amount | 1158.00 | 1178.00
+holdout 39_D_hard F rate | 1942.00 | 1542.00
+holdout 39_D_hard F amount | 19420.00 | 15420.00
+holdout 42_C_hard F buyer_name | ज्ञानोदय विद्यालय | श्ञानोदय विद्यालय
+holdout 43_D_hard - subtotal | 166392.00 | None
+holdout 43_D_hard - description | ढोका | टोका
+holdout 44_A_hard F buyer_name | ज्ञानोदय विद्यालय | जानोदय विद्यालय
+holdout 44_A_hard F quantity | 2 | 769
+holdout 44_A_hard F rate | 769.00 | 0
+holdout 44_A_hard F description | कुर्सी | कुसी
+holdout 45_B_hard F description | झोला | झौला
+holdout 45_B_hard F description | फलामे डण्डी | फलामै डण्डी
+holdout 45_B_hard F quantity | 21 | 0
+holdout 45_B_hard F rate | 2200.00 | 46200
+holdout 45_B_hard F amount | 46200.00 | 0
+holdout 45_B_hard F quantity | 6 | 8206.00
+holdout 45_B_hard F rate | 8206.00 | 49236
+holdout 45_B_hard F amount | 49236.00 | 0
+holdout 47_D_hard F buyer_name | मीना राई | मीना
+holdout 47_D_hard F subtotal | 178253.00 | None
+holdout 47_D_hard F discount | 100.00 | 0
+holdout 47_D_hard F description | कुर्सी | कुसी
+{'holdout': 87.6, 'A': 90.1, 'clean': 86.5, 'ALL': 87.6, 'B': 87.1, 'C': 86.7, 'D': 86.9, 'photo': 92.1, 'hard': 84.2} badnum 27 missed 7 falseflag 2 of 48
+{'seller_name': 91.7, 'buyer_name': 89.6, 'seller_pan': 75.0, 'buyer_pan': 79.2, 'bill_number': 87.5, 'date_bs': 95.8, 'subtotal': 70.8, 'taxable': 89.6, 'vat': 93.8, 'total': 93.8, 'description': 91.1, 'quantity': 91.1, 'rate': 86.0, 'amount': 86.6, 'discount': 75.0}
+name< 0.4 wrong caught 2 / 14 right flagged 0
+name< 0.5 wrong caught 4 / 14 right flagged 0
+name< 0.55 wrong caught 5 / 14 right flagged 0
+name< 0.6 wrong caught 5 / 14 right flagged 3
+name< 0.65 wrong caught 5 / 14 right flagged 5
+name< 0.7 wrong caught 7 / 14 right flagged 6

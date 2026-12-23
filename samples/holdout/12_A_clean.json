@@ -1,0 +1,32 @@
+{
+ "seller_name": "बागमती मेडिकल हल",
+ "seller_pan": "302156916",
+ "buyer_name": "सरस्वती भट्टराई",
+ "buyer_pan": "240848120",
+ "bill_number": "6641",
+ "date_bs": "2082-07-20",
+ "items": [
+  {
+   "description": "मह",
+   "quantity": "10",
+   "rate": "880.00",
+   "amount": "8800.00"
+  },
+  {
+   "description": "झोला",
+   "quantity": "16",
+   "rate": "998.00",
+   "amount": "15968.00"
+  }
+ ],
+ "subtotal": "24768.00",
+ "discount": "100.00",
+ "taxable": "24668.00",
+ "vat": "3206.84",
+ "total": "27874.84",
+ "_about": {
+  "layout": "A",
+  "font": "Aparajita",
+  "condition": "clean"
+ }
+}

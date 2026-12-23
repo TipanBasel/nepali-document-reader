@@ -1,0 +1,32 @@
+{
+ "seller_name": "तिलिचो फर्निचर",
+ "seller_pan": "600492213",
+ "buyer_name": "सरस्वती भट्टराई",
+ "buyer_pan": "291451019",
+ "bill_number": "5249",
+ "date_bs": "2081-09-08",
+ "items": [
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "24",
+   "rate": "104.00",
+   "amount": "2496.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "1",
+   "rate": "418.00",
+   "amount": "418.00"
+  }
+ ],
+ "subtotal": "2914.00",
+ "discount": null,
+ "taxable": "2914.00",
+ "vat": "378.82",
+ "total": "3292.82",
+ "_about": {
+  "layout": "C",
+  "font": "Aparajita",
+  "condition": "clean"
+ }
+}

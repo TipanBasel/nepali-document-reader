@@ -1,0 +1,56 @@
+{
+ "seller_name": "नमुना ट्रेडर्स",
+ "seller_pan": "508168059",
+ "buyer_name": "गीता गुरुङ",
+ "buyer_pan": "230311887",
+ "bill_number": "6270",
+ "date_bs": "2081-11-13",
+ "items": [
+  {
+   "description": "पङ्खा",
+   "quantity": "7",
+   "rate": "2356.00",
+   "amount": "16492.00"
+  },
+  {
+   "description": "सिमेन्ट",
+   "quantity": "20",
+   "rate": "771.00",
+   "amount": "15420.00"
+  },
+  {
+   "description": "कम्बल",
+   "quantity": "20",
+   "rate": "1673.00",
+   "amount": "33460.00"
+  },
+  {
+   "description": "बत्ती",
+   "quantity": "15",
+   "rate": "143.00",
+   "amount": "2145.00"
+  },
+  {
+   "description": "दाल",
+   "quantity": "9",
+   "rate": "179.00",
+   "amount": "1611.00"
+  },
+  {
+   "description": "कापी",
+   "quantity": "4",
+   "rate": "57.00",
+   "amount": "228.00"
+  }
+ ],
+ "subtotal": "69356.00",
+ "discount": "100.00",
+ "taxable": "69256.00",
+ "vat": "9003.28",
+ "total": "78259.28",
+ "_about": {
+  "layout": "A",
+  "font": "Kokila",
+  "condition": "photo"
+ }
+}

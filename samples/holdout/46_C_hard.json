@@ -1,0 +1,44 @@
+{
+ "seller_name": "मेची ट्रेड सेन्टर",
+ "seller_pan": "531511351",
+ "buyer_name": "मीना राई",
+ "buyer_pan": "194859520",
+ "bill_number": "6618",
+ "date_bs": "2082-12-05",
+ "items": [
+  {
+   "description": "घिउ",
+   "quantity": "18",
+   "rate": "1152.00",
+   "amount": "20736.00"
+  },
+  {
+   "description": "मिठाई",
+   "quantity": "8",
+   "rate": "634.00",
+   "amount": "5072.00"
+  },
+  {
+   "description": "मह",
+   "quantity": "23",
+   "rate": "869.00",
+   "amount": "19987.00"
+  },
+  {
+   "description": "ऐना",
+   "quantity": "8",
+   "rate": "756.00",
+   "amount": "6048.00"
+  }
+ ],
+ "subtotal": "51843.00",
+ "discount": "50.00",
+ "taxable": "51793.00",
+ "vat": "6733.09",
+ "total": "58526.09",
+ "_about": {
+  "layout": "C",
+  "font": "Mangal",
+  "condition": "hard"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "seller_name": "बागमती मेडिकल हल",
+ "seller_pan": "548553324",
+ "buyer_name": "विष्णु खड्का",
+ "buyer_pan": "117607345",
+ "bill_number": "5011",
+ "date_bs": "2081-07-20",
+ "items": [
+  {
+   "description": "प्लास्टिक बाल्टी",
+   "quantity": "8",
+   "rate": "288.00",
+   "amount": "2304.00"
+  },
+  {
+   "description": "जुत्ता",
+   "quantity": "20",
+   "rate": "1942.00",
+   "amount": "38840.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "9",
+   "rate": "428.00",
+   "amount": "3852.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "11",
+   "rate": "106.00",
+   "amount": "1166.00"
+  },
+  {
+   "description": "झोला",
+   "quantity": "2",
+   "rate": "981.00",
+   "amount": "1962.00"
+  },
+  {
+   "description": "टेबल",
+   "quantity": "10",
+   "rate": "5395.00",
+   "amount": "53950.00"
+  }
+ ],
+ "subtotal": "102074.00",
+ "discount": null,
+ "taxable": "102074.00",
+ "vat": "13269.62",
+ "total": "115343.62",
+ "_about": {
+  "layout": "C",
+  "font": "Nirmala UI",
+  "condition": "clean"
+ }
+}

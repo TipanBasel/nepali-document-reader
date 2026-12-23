@@ -1,0 +1,32 @@
+{
+ "seller_name": "कर्णाली अर्गानिक पसल",
+ "seller_pan": "477425669",
+ "buyer_name": "मीना राई",
+ "buyer_pan": "119113625",
+ "bill_number": "4801",
+ "date_bs": "2082-11-14",
+ "items": [
+  {
+   "description": "झोला",
+   "quantity": "2",
+   "rate": "994.00",
+   "amount": "1988.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "17",
+   "rate": "107.00",
+   "amount": "1819.00"
+  }
+ ],
+ "subtotal": "3807.00",
+ "discount": null,
+ "taxable": "3807.00",
+ "vat": "494.91",
+ "total": "4301.91",
+ "_about": {
+  "layout": "A",
+  "font": "Aparajita",
+  "condition": "clean"
+ }
+}

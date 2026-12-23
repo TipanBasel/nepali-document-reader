@@ -1,0 +1,50 @@
+{
+ "seller_name": "बागमती मेडिकल हल",
+ "seller_pan": "544124091",
+ "buyer_name": "मीना राई",
+ "buyer_pan": "243545589",
+ "bill_number": "6195",
+ "date_bs": "2082-12-27",
+ "items": [
+  {
+   "description": "झोला",
+   "quantity": "25",
+   "rate": "992.00",
+   "amount": "24800.00"
+  },
+  {
+   "description": "प्लास्टिक बाल्टी",
+   "quantity": "19",
+   "rate": "283.00",
+   "amount": "5377.00"
+  },
+  {
+   "description": "मह",
+   "quantity": "19",
+   "rate": "875.00",
+   "amount": "16625.00"
+  },
+  {
+   "description": "औषधि",
+   "quantity": "13",
+   "rate": "132.00",
+   "amount": "1716.00"
+  },
+  {
+   "description": "घिउ",
+   "quantity": "6",
+   "rate": "1146.00",
+   "amount": "6876.00"
+  }
+ ],
+ "subtotal": "55394.00",
+ "discount": "100.00",
+ "taxable": "55294.00",
+ "vat": "7188.22",
+ "total": "62482.22",
+ "_about": {
+  "layout": "C",
+  "font": "Nirmala UI",
+  "condition": "photo"
+ }
+}

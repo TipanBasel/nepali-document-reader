@@ -1,0 +1,38 @@
+{
+ "seller_name": "श्री गणेश किराना पसल",
+ "seller_pan": "611040491",
+ "buyer_name": "हरि प्रसाद अधिकारी",
+ "buyer_pan": "280387373",
+ "bill_number": "9520",
+ "date_bs": "2081-08-06",
+ "items": [
+  {
+   "description": "कापी",
+   "quantity": "14",
+   "rate": "51.00",
+   "amount": "714.00"
+  },
+  {
+   "description": "पङ्खा",
+   "quantity": "13",
+   "rate": "2355.00",
+   "amount": "30615.00"
+  },
+  {
+   "description": "बत्ती",
+   "quantity": "18",
+   "rate": "141.00",
+   "amount": "2538.00"
+  }
+ ],
+ "subtotal": "33867.00",
+ "discount": "100.00",
+ "taxable": "33767.00",
+ "vat": "4389.71",
+ "total": "38156.71",
+ "_about": {
+  "layout": "A",
+  "font": "Nirmala UI",
+  "condition": "photo"
+ }
+}

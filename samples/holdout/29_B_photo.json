@@ -1,0 +1,38 @@
+{
+ "seller_name": "शुभलाभ जुत्ता घर",
+ "seller_pan": "384258398",
+ "buyer_name": "दीपक चौधरी",
+ "buyer_pan": "144317279",
+ "bill_number": "2168",
+ "date_bs": "2082-02-25",
+ "items": [
+  {
+   "description": "ढोका",
+   "quantity": "7",
+   "rate": "8207.00",
+   "amount": "57449.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "2",
+   "rate": "96.00",
+   "amount": "192.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "15",
+   "rate": "415.00",
+   "amount": "6225.00"
+  }
+ ],
+ "subtotal": "63866.00",
+ "discount": null,
+ "taxable": "63866.00",
+ "vat": "8302.58",
+ "total": "72168.58",
+ "_about": {
+  "layout": "B",
+  "font": "Nirmala UI",
+  "condition": "photo"
+ }
+}

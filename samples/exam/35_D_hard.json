@@ -1,0 +1,56 @@
+{
+ "seller_name": "मेची ट्रेड सेन्टर",
+ "seller_pan": "614919235",
+ "buyer_name": "सरस्वती भट्टराई",
+ "buyer_pan": "216574372",
+ "bill_number": "7849",
+ "date_bs": "2082-12-05",
+ "items": [
+  {
+   "description": "झोला",
+   "quantity": "23",
+   "rate": "982.00",
+   "amount": "22586.00"
+  },
+  {
+   "description": "मिठाई",
+   "quantity": "2",
+   "rate": "641.00",
+   "amount": "1282.00"
+  },
+  {
+   "description": "औषधि",
+   "quantity": "2",
+   "rate": "131.00",
+   "amount": "262.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "20",
+   "rate": "101.00",
+   "amount": "2020.00"
+  },
+  {
+   "description": "ऐना",
+   "quantity": "13",
+   "rate": "762.00",
+   "amount": "9906.00"
+  },
+  {
+   "description": "कुर्सी",
+   "quantity": "7",
+   "rate": "2205.00",
+   "amount": "15435.00"
+  }
+ ],
+ "subtotal": "51491.00",
+ "discount": "100.00",
+ "taxable": "51391.00",
+ "vat": "6680.83",
+ "total": "58071.83",
+ "_about": {
+  "layout": "D",
+  "font": "Sanskrit Text",
+  "condition": "hard"
+ }
+}

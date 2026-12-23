@@ -1,0 +1,44 @@
+{
+ "seller_name": "अन्नपूर्ण हार्डवेयर",
+ "seller_pan": "429624473",
+ "buyer_name": "नमुना प्रा. लि.",
+ "buyer_pan": "225864886",
+ "bill_number": "1017",
+ "date_bs": "2081-06-04",
+ "items": [
+  {
+   "description": "तेल",
+   "quantity": "16",
+   "rate": "259.00",
+   "amount": "4144.00"
+  },
+  {
+   "description": "कलम",
+   "quantity": "20",
+   "rate": "31.00",
+   "amount": "620.00"
+  },
+  {
+   "description": "कम्बल",
+   "quantity": "8",
+   "rate": "1678.00",
+   "amount": "13424.00"
+  },
+  {
+   "description": "कापी",
+   "quantity": "6",
+   "rate": "52.00",
+   "amount": "312.00"
+  }
+ ],
+ "subtotal": "18500.00",
+ "discount": "100.00",
+ "taxable": "18400.00",
+ "vat": "2392.00",
+ "total": "20792.00",
+ "_about": {
+  "layout": "B",
+  "font": "Kokila",
+  "condition": "clean"
+ }
+}

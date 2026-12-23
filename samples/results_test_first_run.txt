@@ -1,0 +1,180 @@
+
+By condition
+  clean          91.5%  (281/307)
+  photo          93.5%  (288/308)
+  hard           84.1%  (265/315)
+
+By layout
+  A              97.2%  (318/327)
+  B              93.7%  (299/319)
+  C              76.4%  (217/284)
+
+By field
+  seller_name    88.9%  (32/36)
+  buyer_name     66.7%  (24/36)
+  seller_pan     88.9%  (32/36)
+  buyer_pan      88.9%  (32/36)
+  bill_number    97.2%  (35/36)
+  date_bs        77.8%  (28/36)
+  subtotal       94.4%  (34/36)
+  discount       72.7%  (16/22)
+  taxable        86.1%  (31/36)
+  vat            88.9%  (32/36)
+  total          97.2%  (35/36)
+  description    81.8%  (112/137)
+  quantity       92.7%  (127/137)
+  rate           96.4%  (132/137)
+  amount         96.4%  (132/137)
+
+All fields       89.7%  (834/930)
+Bills with every number, date and PAN right: 16/36
+Bills with a wrong number that were sent for review: 19/20
+Correct bills sent for review by mistake: 0/16
+
+00_A_clean.jpg  flagged=False
+   description: wanted 'किताब', got 'किताब र'
+
+02_C_clean.jpg  flagged=True
+   buyer_name: wanted 'नमुना प्रा. लि.', got 'Name: नमुना प्रा. लि.'
+   buyer_pan: wanted '289567735', got '82849934'
+   date_bs: wanted '2082-09-20', got '2022-08-20'
+   subtotal: wanted '21837.00', got '21827.00'
+   discount: wanted '50.00', got '40.00'
+   vat: wanted '2832.31', got '2832.21'
+   description: wanted 'बत्ती', got 'None'
+   quantity: wanted '21', got 'None'
+   rate: wanted '142.00', got 'None'
+   amount: wanted '2982.00', got 'None'
+   description: wanted 'तार', got 'None'
+   quantity: wanted '3', got 'None'
+   rate: wanted '80.00', got 'None'
+   amount: wanted '240.00', got 'None'
+
+04_B_clean.jpg  flagged=False
+   seller_name: wanted 'नमुना ट्रेडर्स', got 'नमना ट्रेडर्स'
+
+05_C_clean.jpg  flagged=True
+   buyer_name: wanted 'हरि प्रसाद अधिकारी', got 'Name: हरि प्रसाद अधिकारी'
+   buyer_pan: wanted '235075598', got '225075598'
+   taxable: wanted '60215.00', got '284.00'
+
+07_B_clean.jpg  flagged=True
+   seller_name: wanted 'जनता कपडा पसल', got 'काठमाडौं, नेपाल'
+   discount: wanted '100.00', got 'None'
+
+08_C_clean.jpg  flagged=False
+   buyer_name: wanted 'गीता गुरुङ', got 'Name: गीता गुरुङ'
+
+11_C_clean.jpg  flagged=True
+   seller_name: wanted 'नमुना ट्रेडर्स', got 'नमृना ट्रेडर्स'
+   buyer_name: wanted 'हरि प्रसाद अधिकारी', got 'Name: हरि प्रसाद अधिकारी'
+   date_bs: wanted '2082-01-23', got '2022-09-23'
+   taxable: wanted '51790.00', got '44980.00'
+
+13_B_photo.jpg  flagged=True
+   seller_name: wanted 'फेवा सप्लायर्स', got 'फेवा सप्लायर'
+   description: wanted 'पङ्खा', got 'पङ्खा र३'
+   quantity: wanted '23', got 'None'
+
+14_C_photo.jpg  flagged=True
+   buyer_name: wanted 'एभरेष्ट स्कुल', got 'Name: एभरेष्ट स्कुल'
+   seller_pan: wanted '391505556', got '291505556'
+   date_bs: wanted '2081-10-10', got '2022/20/20'
+
+17_C_photo.jpg  flagged=True
+   buyer_name: wanted 'नमुना प्रा. लि.', got 'Name: नमुना प्रा. लि.'
+   date_bs: wanted '2082-11-13', got '2022/22/23'
+   vat: wanted '8331.31', got '6332.32'
+
+18_A_photo.jpg  flagged=True
+   discount: wanted '100.00', got 'None'
+
+19_B_photo.jpg  flagged=True
+   discount: wanted '100.00', got 'None'
+   description: wanted 'पङ्खा', got 'पडङ्खा'
+
+20_C_photo.jpg  flagged=True
+   buyer_name: wanted 'एभरेष्ट स्कुल', got 'Name: एभरेष्ट स्कुल'
+   description: wanted 'चिया पत्ती', got 'चिया पत्ती ¥'
+   quantity: wanted '4', got 'None'
+
+22_B_photo.jpg  flagged=False
+   description: wanted 'चिया पत्ती', got 'चियाप्त्ती'
+
+23_C_photo.jpg  flagged=True
+   buyer_name: wanted 'एभरेष्ट स्कुल', got 'Name: एभरेष्ट स्कुल'
+   date_bs: wanted '2081-05-19', got '2029/04/98'
+   subtotal: wanted '15731.00', got '94039.00'
+   discount: wanted '100.00', got '900.00'
+
+24_A_hard.jpg  flagged=True
+   description: wanted 'चामल', got 'चामल श्छ'
+   quantity: wanted '17', got 'None'
+   amount: wanted '31399.00', got '3139900'
+   description: wanted 'तेल', got 'तेत'
+
+25_B_hard.jpg  flagged=False
+   taxable: wanted '52995.00', got 'None'
+   description: wanted 'कापी', got 'कापी ॥'
+
+26_C_hard.jpg  flagged=False
+   buyer_name: wanted 'गीता गुरुङ', got 'Name: गीता गुरुङ'
+   description: wanted 'तेल', got 'तेत'
+   description: wanted 'कम्बल', got 'कम्बत'
+
+27_A_hard.jpg  flagged=True
+   bill_number: wanted '2203', got 'None'
+   description: wanted 'चिया पत्ती', got 'चियापती'
+
+28_B_hard.jpg  flagged=True
+   description: wanted 'रङ', got 'र्ङ'
+   description: wanted 'दाल', got 'दाल पछ'
+   quantity: wanted '17', got 'None'
+
+29_C_hard.jpg  flagged=True
+   buyer_name: wanted 'एभरेष्ट स्कुल', got 'Name: Tare स्कुल'
+   seller_pan: wanted '482558478', got '482508478'
+   buyer_pan: wanted '274387527', got '1902743870527'
+   date_bs: wanted '2082-06-05', got '208 2/06/05'
+   description: wanted 'चामल', got 'खामल'
+   description: wanted 'कम्बल', got 'कम्बल ॥'
+   quantity: wanted '6', got '1'
+   rate: wanted '1675.00', got '1670.00'
+   description: wanted 'रङ', got 'ग्ड'
+
+30_A_hard.jpg  flagged=False
+   description: wanted 'चिया पत्ती', got 'चियापती'
+
+31_B_hard.jpg  flagged=True
+   seller_pan: wanted '506114536', got '006114536'
+   date_bs: wanted '2082-11-17', got '2082-11-67'
+   description: wanted 'कम्बल', got 'कम्बल १९'
+
+32_C_hard.jpg  flagged=True
+   buyer_name: wanted 'एभरेष्ट स्कुल', got 'Name: एभरेष्ट स्कुल'
+   seller_pan: wanted '506660151', got '006660151'
+   buyer_pan: wanted '287223591', got '2872230591'
+   discount: wanted '100.00', got 'None'
+   taxable: wanted '10104.00', got 'None'
+   vat: wanted '1313.52', got 'None'
+   description: wanted 'तेल', got 'aa'
+   description: wanted 'कलम', got 'किताब'
+   quantity: wanted '2', got '18'
+   rate: wanted '30.00', got '457.00'
+   amount: wanted '60.00', got '8226.00'
+   description: wanted 'किताब', got 'None'
+   quantity: wanted '18', got 'None'
+   rate: wanted '457.00', got 'None'
+   amount: wanted '8226.00', got 'None'
+
+34_B_hard.jpg  flagged=True
+   description: wanted 'चिया पत्ती', got 'चियाफ्ती'
+   description: wanted 'साबुन', got 'साबुन |]'
+   quantity: wanted '4', got 'None'
+
+35_C_hard.jpg  flagged=True
+   buyer_name: wanted 'एभरेष्ट स्कुल', got 'Name: एभरेष्ट स्कुल'
+   date_bs: wanted '2081-12-24', got '20¢ 9/92/24'
+   taxable: wanted '797.00', got '86.00'
+   vat: wanted '103.61', got '903.69'
+   total: wanted '900.61', got '90061'

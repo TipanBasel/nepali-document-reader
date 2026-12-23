@@ -1,0 +1,32 @@
+{
+ "seller_name": "जनता कपडा पसल",
+ "seller_pan": "376047819",
+ "buyer_name": "नमुना प्रा. लि.",
+ "buyer_pan": "285387578",
+ "bill_number": "7565",
+ "date_bs": "2081-11-23",
+ "items": [
+  {
+   "description": "साबुन",
+   "quantity": "14",
+   "rate": "49.00",
+   "amount": "686.00"
+  },
+  {
+   "description": "तेल",
+   "quantity": "5",
+   "rate": "272.00",
+   "amount": "1360.00"
+  }
+ ],
+ "subtotal": "2046.00",
+ "discount": null,
+ "taxable": "2046.00",
+ "vat": "265.98",
+ "total": "2311.98",
+ "_about": {
+  "layout": "B",
+  "font": "Kokila",
+  "condition": "hard"
+ }
+}

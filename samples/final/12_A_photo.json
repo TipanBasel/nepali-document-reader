@@ -1,0 +1,44 @@
+{
+ "seller_name": "जनता कपडा पसल",
+ "seller_pan": "541089972",
+ "buyer_name": "सीता शर्मा",
+ "buyer_pan": "115940091",
+ "bill_number": "3366",
+ "date_bs": "2082-04-21",
+ "items": [
+  {
+   "description": "रङ",
+   "quantity": "23",
+   "rate": "1240.00",
+   "amount": "28520.00"
+  },
+  {
+   "description": "चिनी",
+   "quantity": "19",
+   "rate": "90.00",
+   "amount": "1710.00"
+  },
+  {
+   "description": "चामल",
+   "quantity": "24",
+   "rate": "1849.00",
+   "amount": "44376.00"
+  },
+  {
+   "description": "दाल",
+   "quantity": "14",
+   "rate": "180.00",
+   "amount": "2520.00"
+  }
+ ],
+ "subtotal": "77126.00",
+ "discount": "100.00",
+ "taxable": "77026.00",
+ "vat": "10013.38",
+ "total": "87039.38",
+ "_about": {
+  "layout": "A",
+  "font": "Nirmala UI",
+  "condition": "photo"
+ }
+}

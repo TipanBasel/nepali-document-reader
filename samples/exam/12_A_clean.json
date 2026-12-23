@@ -1,0 +1,44 @@
+{
+ "seller_name": "बागमती मेडिकल हल",
+ "seller_pan": "599313683",
+ "buyer_name": "सरस्वती भट्टराई",
+ "buyer_pan": "279980938",
+ "bill_number": "4438",
+ "date_bs": "2082-08-02",
+ "items": [
+  {
+   "description": "मिठाई",
+   "quantity": "14",
+   "rate": "634.00",
+   "amount": "8876.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "14",
+   "rate": "102.00",
+   "amount": "1428.00"
+  },
+  {
+   "description": "ऐना",
+   "quantity": "4",
+   "rate": "754.00",
+   "amount": "3016.00"
+  },
+  {
+   "description": "कुर्सी",
+   "quantity": "17",
+   "rate": "2197.00",
+   "amount": "37349.00"
+  }
+ ],
+ "subtotal": "50669.00",
+ "discount": "50.00",
+ "taxable": "50619.00",
+ "vat": "6580.47",
+ "total": "57199.47",
+ "_about": {
+  "layout": "A",
+  "font": "Kokila",
+  "condition": "clean"
+ }
+}

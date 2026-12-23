@@ -1,0 +1,44 @@
+{
+ "seller_name": "लुम्बिनी पुस्तक पसल",
+ "seller_pan": "362748802",
+ "buyer_name": "राम बहादुर थापा",
+ "buyer_pan": "189461020",
+ "bill_number": "6051",
+ "date_bs": "2082-09-28",
+ "items": [
+  {
+   "description": "दाल",
+   "quantity": "3",
+   "rate": "181.00",
+   "amount": "543.00"
+  },
+  {
+   "description": "चिया पत्ती",
+   "quantity": "22",
+   "rate": "326.00",
+   "amount": "7172.00"
+  },
+  {
+   "description": "साबुन",
+   "quantity": "12",
+   "rate": "50.00",
+   "amount": "600.00"
+  },
+  {
+   "description": "कापी",
+   "quantity": "10",
+   "rate": "51.00",
+   "amount": "510.00"
+  }
+ ],
+ "subtotal": "8825.00",
+ "discount": null,
+ "taxable": "8825.00",
+ "vat": "1147.25",
+ "total": "9972.25",
+ "_about": {
+  "layout": "A",
+  "font": "Utsaah",
+  "condition": "hard"
+ }
+}

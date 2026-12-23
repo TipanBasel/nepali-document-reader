@@ -1,0 +1,32 @@
+{
+ "seller_name": "सगरमाथा स्टेशनरी",
+ "seller_pan": "345354484",
+ "buyer_name": "नमुना प्रा. लि.",
+ "buyer_pan": "218518465",
+ "bill_number": "1637",
+ "date_bs": "2082-11-13",
+ "items": [
+  {
+   "description": "चामल",
+   "quantity": "12",
+   "rate": "1851.00",
+   "amount": "22212.00"
+  },
+  {
+   "description": "कम्बल",
+   "quantity": "25",
+   "rate": "1675.00",
+   "amount": "41875.00"
+  }
+ ],
+ "subtotal": "64087.00",
+ "discount": null,
+ "taxable": "64087.00",
+ "vat": "8331.31",
+ "total": "72418.31",
+ "_about": {
+  "layout": "C",
+  "font": "Kokila",
+  "condition": "photo"
+ }
+}

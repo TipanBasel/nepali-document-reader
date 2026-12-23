@@ -1,0 +1,50 @@
+{
+ "seller_name": "तिलिचो फर्निचर",
+ "seller_pan": "610002548",
+ "buyer_name": "दीपक चौधरी",
+ "buyer_pan": "147730819",
+ "bill_number": "4078",
+ "date_bs": "2081-01-24",
+ "items": [
+  {
+   "description": "औषधि",
+   "quantity": "5",
+   "rate": "128.00",
+   "amount": "640.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "2",
+   "rate": "114.00",
+   "amount": "228.00"
+  },
+  {
+   "description": "कुर्सी",
+   "quantity": "21",
+   "rate": "2192.00",
+   "amount": "46032.00"
+  },
+  {
+   "description": "मह",
+   "quantity": "8",
+   "rate": "881.00",
+   "amount": "7048.00"
+  },
+  {
+   "description": "ऐना",
+   "quantity": "2",
+   "rate": "752.00",
+   "amount": "1504.00"
+  }
+ ],
+ "subtotal": "55452.00",
+ "discount": null,
+ "taxable": "55452.00",
+ "vat": "7208.76",
+ "total": "62660.76",
+ "_about": {
+  "layout": "C",
+  "font": "Aparajita",
+  "condition": "clean"
+ }
+}

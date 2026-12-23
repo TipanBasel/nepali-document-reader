@@ -1,0 +1,32 @@
+{
+ "seller_name": "शुभलाभ जुत्ता घर",
+ "seller_pan": "483257842",
+ "buyer_name": "विष्णु खड्का",
+ "buyer_pan": "163535848",
+ "bill_number": "3229",
+ "date_bs": "2081-02-22",
+ "items": [
+  {
+   "description": "कुर्सी",
+   "quantity": "20",
+   "rate": "2194.00",
+   "amount": "43880.00"
+  },
+  {
+   "description": "झोला",
+   "quantity": "18",
+   "rate": "998.00",
+   "amount": "17964.00"
+  }
+ ],
+ "subtotal": "61844.00",
+ "discount": "100.00",
+ "taxable": "61744.00",
+ "vat": "8026.72",
+ "total": "69770.72",
+ "_about": {
+  "layout": "A",
+  "font": "Aparajita",
+  "condition": "hard"
+ }
+}

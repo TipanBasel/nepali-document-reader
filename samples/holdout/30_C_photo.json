@@ -1,0 +1,32 @@
+{
+ "seller_name": "जानकी मिठाई भण्डार",
+ "seller_pan": "337482524",
+ "buyer_name": "ज्ञानोदय विद्यालय",
+ "buyer_pan": "241722071",
+ "bill_number": "2140",
+ "date_bs": "2082-12-13",
+ "items": [
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "25",
+   "rate": "107.00",
+   "amount": "2675.00"
+  },
+  {
+   "description": "कुर्सी",
+   "quantity": "24",
+   "rate": "2204.00",
+   "amount": "52896.00"
+  }
+ ],
+ "subtotal": "55571.00",
+ "discount": "100.00",
+ "taxable": "55471.00",
+ "vat": "7211.23",
+ "total": "62682.23",
+ "_about": {
+  "layout": "C",
+  "font": "Nirmala UI",
+  "condition": "photo"
+ }
+}

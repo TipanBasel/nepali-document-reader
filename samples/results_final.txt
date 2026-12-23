@@ -1,0 +1,142 @@
+
+By condition
+  clean          96.3%  (311/323)
+  photo          98.0%  (294/300)
+  hard           82.9%  (262/316)
+
+By layout
+  A              92.3%  (286/310)
+  B              97.3%  (322/331)
+  C              86.9%  (259/298)
+
+By field
+  seller_name    94.4%  (34/36)
+  buyer_name     97.2%  (35/36)
+  seller_pan     91.7%  (33/36)
+  buyer_pan      97.2%  (35/36)
+  bill_number   100.0%  (36/36)
+  date_bs        88.9%  (32/36)
+  subtotal       97.2%  (35/36)
+  taxable       100.0%  (36/36)
+  vat            97.2%  (35/36)
+  total          94.4%  (34/36)
+  description    82.7%  (115/139)
+  quantity       91.4%  (127/139)
+  rate           93.5%  (130/139)
+  amount         94.2%  (131/139)
+  discount       82.6%  (19/23)
+
+All fields       92.3%  (867/939)
+Bills with every number, date and PAN right: 23/36
+Bills with a wrong number that were sent for review: 13/13
+Correct bills sent for review by mistake: 6/23
+
+02_C_clean.jpg  flagged=True
+   seller_pan: wanted '356799917', got '256799917'
+   date_bs: wanted '2082-09-14', got '2062-08-02'
+
+03_A_clean.jpg  flagged=True
+   description: wanted 'रङ', got 'पङ्खा ¥'
+   quantity: wanted '11', got 'None'
+   rate: wanted '1235.00', got '2251.00'
+   amount: wanted '13585.00', got '9404.00'
+   description: wanted 'पङ्खा', got 'None'
+   quantity: wanted '4', got 'None'
+   rate: wanted '2351.00', got 'None'
+   amount: wanted '9404.00', got 'None'
+
+08_C_clean.jpg  flagged=False
+   description: wanted 'साबुन', got 'र साबुन'
+
+11_C_clean.jpg  flagged=True
+   date_bs: wanted '2082-05-11', got '2022/04/94'
+
+14_C_photo.jpg  flagged=True
+   description: wanted 'साबुन', got 'साबुन रर'
+   quantity: wanted '22', got 'None'
+
+15_A_photo.jpg  flagged=True
+   seller_name: wanted 'जनता कपडा पसल', got 'ललितपुर, नेपाल'
+   discount: wanted '50.00', got '70.00'
+
+20_C_photo.jpg  flagged=False
+   description: wanted 'तार', got '§ AK'
+
+23_C_photo.jpg  flagged=True
+   description: wanted 'बत्ती', got 'wt'
+
+24_A_hard.jpg  flagged=True
+   discount: wanted '50.00', got '40.00'
+   total: wanted '8435.45', got '843545'
+   rate: wanted '21.00', got '2100'
+   amount: wanted '315.00', got '31500'
+
+25_B_hard.jpg  flagged=True
+   discount: wanted '50.00', got '40.00'
+
+26_C_hard.jpg  flagged=True
+   date_bs: wanted '2082-11-19', got '208 2/11/19'
+   vat: wanted '805.48', got '80548'
+   description: wanted 'किताब', got 'किताब g'
+   quantity: wanted '9', got 'None'
+
+27_A_hard.jpg  flagged=True
+   seller_pan: wanted '552183583', got '552183083'
+   description: wanted 'चिया पत्ती', got 'चियाप्ती'
+
+28_B_hard.jpg  flagged=True
+   seller_name: wanted 'अन्नपूर्ण हार्डवेयर', got 'HAT हार्डवेयर'
+
+29_C_hard.jpg  flagged=True
+   buyer_name: wanted 'एभरेष्ट स्कुल', got '148 स्कुल'
+   description: wanted 'रङ', got 'ग्ड'
+
+30_A_hard.jpg  flagged=True
+   total: wanted '16657.33', got '6657.33'
+   description: wanted 'तेल', got 't aa'
+   description: wanted 'किताब', got '> किताब te'
+   quantity: wanted '17', got 'None'
+   rate: wanted '451.00', got '471.00'
+   description: wanted 'चिया पत्ती', got 'चियापती'
+   description: wanted 'सिमेन्ट', got 'सिमेन्ट १'
+
+31_B_hard.jpg  flagged=True
+   subtotal: wanted '39114.00', got '0'
+   discount: wanted '100.00', got '0'
+   description: wanted 'तेल', got 'तैल'
+   rate: wanted '259.00', got '2059.00'
+   amount: wanted '518.00', got '718.00'
+   description: wanted 'चामल', got '> चामल te'
+   quantity: wanted '17', got 'None'
+
+32_C_hard.jpg  flagged=True
+   seller_pan: wanted '307066869', got '207066869'
+   buyer_pan: wanted '202163816', got '190202163816'
+   description: wanted 'दाल', got 'दाल श्र'
+   quantity: wanted '12', got 'None'
+   description: wanted 'तेल', got '> aa'
+   description: wanted 'रङ', got 'रड'
+
+33_A_hard.jpg  flagged=True
+   description: wanted 'चिया पत्ती', got 'चियाफ्ती'
+
+35_C_hard.jpg  flagged=True
+   date_bs: wanted '2082-05-11', got '208 2/05/11'
+   description: wanted 'कलम', got 'कलम ¥'
+   quantity: wanted '4', got 'None'
+   description: wanted 'कम्बल', got 'किताब'
+   quantity: wanted '14', got '21'
+   rate: wanted '1666.00', got '457.00'
+   amount: wanted '23324.00', got '9597.00'
+   description: wanted 'किताब', got 'चामल'
+   quantity: wanted '21', got '9'
+   rate: wanted '457.00', got '1857.00'
+   amount: wanted '9597.00', got '16713.00'
+   description: wanted 'चामल', got 'wh'
+   quantity: wanted '9', got '21'
+   rate: wanted '1857.00', got '151.00'
+   amount: wanted '16713.00', got '3171.00'
+   description: wanted 'बत्ती', got 'None'
+   quantity: wanted '21', got 'None'
+   rate: wanted '151.00', got 'None'
+   amount: wanted '3171.00', got 'None'

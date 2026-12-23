@@ -1,0 +1,38 @@
+{
+ "seller_name": "फेवा सप्लायर्स",
+ "seller_pan": "557822128",
+ "buyer_name": "राम बहादुर थापा",
+ "buyer_pan": "297914540",
+ "bill_number": "660",
+ "date_bs": "2081-09-29",
+ "items": [
+  {
+   "description": "कम्बल",
+   "quantity": "19",
+   "rate": "1683.00",
+   "amount": "31977.00"
+  },
+  {
+   "description": "साबुन",
+   "quantity": "8",
+   "rate": "39.00",
+   "amount": "312.00"
+  },
+  {
+   "description": "दाल",
+   "quantity": "21",
+   "rate": "175.00",
+   "amount": "3675.00"
+  }
+ ],
+ "subtotal": "35964.00",
+ "discount": null,
+ "taxable": "35964.00",
+ "vat": "4675.32",
+ "total": "40639.32",
+ "_about": {
+  "layout": "A",
+  "font": "Nirmala UI",
+  "condition": "clean"
+ }
+}

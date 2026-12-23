@@ -1,0 +1,38 @@
+{
+ "seller_name": "नमुना ट्रेडर्स",
+ "seller_pan": "506660151",
+ "buyer_name": "एभरेष्ट स्कुल",
+ "buyer_pan": "287223591",
+ "bill_number": "9058",
+ "date_bs": "2081-02-13",
+ "items": [
+  {
+   "description": "तेल",
+   "quantity": "7",
+   "rate": "274.00",
+   "amount": "1918.00"
+  },
+  {
+   "description": "कलम",
+   "quantity": "2",
+   "rate": "30.00",
+   "amount": "60.00"
+  },
+  {
+   "description": "किताब",
+   "quantity": "18",
+   "rate": "457.00",
+   "amount": "8226.00"
+  }
+ ],
+ "subtotal": "10204.00",
+ "discount": "100.00",
+ "taxable": "10104.00",
+ "vat": "1313.52",
+ "total": "11417.52",
+ "_about": {
+  "layout": "C",
+  "font": "Mangal",
+  "condition": "hard"
+ }
+}

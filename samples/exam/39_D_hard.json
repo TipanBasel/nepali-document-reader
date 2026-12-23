@@ -1,0 +1,44 @@
+{
+ "seller_name": "शुभलाभ जुत्ता घर",
+ "seller_pan": "388217546",
+ "buyer_name": "दीपक चौधरी",
+ "buyer_pan": "274982994",
+ "bill_number": "8337",
+ "date_bs": "2082-12-20",
+ "items": [
+  {
+   "description": "औषधि",
+   "quantity": "14",
+   "rate": "137.00",
+   "amount": "1918.00"
+  },
+  {
+   "description": "टेबल",
+   "quantity": "15",
+   "rate": "5399.00",
+   "amount": "80985.00"
+  },
+  {
+   "description": "ऐना",
+   "quantity": "15",
+   "rate": "757.00",
+   "amount": "11355.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "16",
+   "rate": "108.00",
+   "amount": "1728.00"
+  }
+ ],
+ "subtotal": "95986.00",
+ "discount": "100.00",
+ "taxable": "95886.00",
+ "vat": "12465.18",
+ "total": "108351.18",
+ "_about": {
+  "layout": "D",
+  "font": "Nirmala UI",
+  "condition": "hard"
+ }
+}

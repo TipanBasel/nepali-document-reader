@@ -1,0 +1,32 @@
+{
+ "seller_name": "कर्णाली अर्गानिक पसल",
+ "seller_pan": "522666154",
+ "buyer_name": "दीपक चौधरी",
+ "buyer_pan": "250819507",
+ "bill_number": "5514",
+ "date_bs": "2082-09-16",
+ "items": [
+  {
+   "description": "जुत्ता",
+   "quantity": "15",
+   "rate": "1954.00",
+   "amount": "29310.00"
+  },
+  {
+   "description": "मह",
+   "quantity": "3",
+   "rate": "870.00",
+   "amount": "2610.00"
+  }
+ ],
+ "subtotal": "31920.00",
+ "discount": "100.00",
+ "taxable": "31820.00",
+ "vat": "4136.60",
+ "total": "35956.60",
+ "_about": {
+  "layout": "C",
+  "font": "Aparajita",
+  "condition": "hard"
+ }
+}

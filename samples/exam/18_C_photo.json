@@ -1,0 +1,50 @@
+{
+ "seller_name": "कर्णाली अर्गानिक पसल",
+ "seller_pan": "523086481",
+ "buyer_name": "दीपक चौधरी",
+ "buyer_pan": "127519513",
+ "bill_number": "1746",
+ "date_bs": "2082-05-02",
+ "items": [
+  {
+   "description": "ऐना",
+   "quantity": "12",
+   "rate": "751.00",
+   "amount": "9012.00"
+  },
+  {
+   "description": "मिठाई",
+   "quantity": "11",
+   "rate": "645.00",
+   "amount": "7095.00"
+  },
+  {
+   "description": "औषधि",
+   "quantity": "19",
+   "rate": "129.00",
+   "amount": "2451.00"
+  },
+  {
+   "description": "जुत्ता",
+   "quantity": "10",
+   "rate": "1957.00",
+   "amount": "19570.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "8",
+   "rate": "104.00",
+   "amount": "832.00"
+  }
+ ],
+ "subtotal": "38960.00",
+ "discount": null,
+ "taxable": "38960.00",
+ "vat": "5064.80",
+ "total": "44024.80",
+ "_about": {
+  "layout": "C",
+  "font": "Sanskrit Text",
+  "condition": "photo"
+ }
+}

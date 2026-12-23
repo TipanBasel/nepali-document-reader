@@ -1,0 +1,32 @@
+{
+ "seller_name": "बागमती मेडिकल हल",
+ "seller_pan": "457779895",
+ "buyer_name": "दीपक चौधरी",
+ "buyer_pan": "196021594",
+ "bill_number": "2262",
+ "date_bs": "2081-09-27",
+ "items": [
+  {
+   "description": "जुत्ता",
+   "quantity": "11",
+   "rate": "1950.00",
+   "amount": "21450.00"
+  },
+  {
+   "description": "कुर्सी",
+   "quantity": "3",
+   "rate": "2199.00",
+   "amount": "6597.00"
+  }
+ ],
+ "subtotal": "28047.00",
+ "discount": null,
+ "taxable": "28047.00",
+ "vat": "3646.11",
+ "total": "31693.11",
+ "_about": {
+  "layout": "B",
+  "font": "Kokila",
+  "condition": "photo"
+ }
+}

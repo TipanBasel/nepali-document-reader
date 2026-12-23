@@ -1,0 +1,50 @@
+{
+ "seller_name": "मेची ट्रेड सेन्टर",
+ "seller_pan": "315270191",
+ "buyer_name": "विष्णु खड्का",
+ "buyer_pan": "263626708",
+ "bill_number": "4513",
+ "date_bs": "2082-12-09",
+ "items": [
+  {
+   "description": "मिठाई",
+   "quantity": "13",
+   "rate": "633.00",
+   "amount": "8229.00"
+  },
+  {
+   "description": "प्लास्टिक बाल्टी",
+   "quantity": "2",
+   "rate": "281.00",
+   "amount": "562.00"
+  },
+  {
+   "description": "झोला",
+   "quantity": "22",
+   "rate": "997.00",
+   "amount": "21934.00"
+  },
+  {
+   "description": "औषधि",
+   "quantity": "22",
+   "rate": "132.00",
+   "amount": "2904.00"
+  },
+  {
+   "description": "घिउ",
+   "quantity": "20",
+   "rate": "1146.00",
+   "amount": "22920.00"
+  }
+ ],
+ "subtotal": "56549.00",
+ "discount": "100.00",
+ "taxable": "56449.00",
+ "vat": "7338.37",
+ "total": "63787.37",
+ "_about": {
+  "layout": "D",
+  "font": "Aparajita",
+  "condition": "photo"
+ }
+}

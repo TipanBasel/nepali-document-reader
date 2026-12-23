@@ -1,0 +1,32 @@
+{
+ "seller_name": "मेची ट्रेड सेन्टर",
+ "seller_pan": "349070530",
+ "buyer_name": "सरस्वती भट्टराई",
+ "buyer_pan": "271803073",
+ "bill_number": "6991",
+ "date_bs": "2082-02-03",
+ "items": [
+  {
+   "description": "औषधि",
+   "quantity": "19",
+   "rate": "132.00",
+   "amount": "2508.00"
+  },
+  {
+   "description": "मह",
+   "quantity": "7",
+   "rate": "883.00",
+   "amount": "6181.00"
+  }
+ ],
+ "subtotal": "8689.00",
+ "discount": null,
+ "taxable": "8689.00",
+ "vat": "1129.57",
+ "total": "9818.57",
+ "_about": {
+  "layout": "B",
+  "font": "Aparajita",
+  "condition": "clean"
+ }
+}

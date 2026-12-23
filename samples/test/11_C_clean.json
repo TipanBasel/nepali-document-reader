@@ -1,0 +1,32 @@
+{
+ "seller_name": "नमुना ट्रेडर्स",
+ "seller_pan": "392509198",
+ "buyer_name": "हरि प्रसाद अधिकारी",
+ "buyer_pan": "254698924",
+ "bill_number": "938",
+ "date_bs": "2082-01-23",
+ "items": [
+  {
+   "description": "कम्बल",
+   "quantity": "17",
+   "rate": "1670.00",
+   "amount": "28390.00"
+  },
+  {
+   "description": "पङ्खा",
+   "quantity": "10",
+   "rate": "2350.00",
+   "amount": "23500.00"
+  }
+ ],
+ "subtotal": "51890.00",
+ "discount": "100.00",
+ "taxable": "51790.00",
+ "vat": "6732.70",
+ "total": "58522.70",
+ "_about": {
+  "layout": "C",
+  "font": "Utsaah",
+  "condition": "clean"
+ }
+}

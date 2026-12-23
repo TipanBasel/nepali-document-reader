@@ -1,0 +1,50 @@
+{
+ "seller_name": "अन्नपूर्ण हार्डवेयर",
+ "seller_pan": "507093737",
+ "buyer_name": "हरि प्रसाद अधिकारी",
+ "buyer_pan": "212286534",
+ "bill_number": "4496",
+ "date_bs": "2081-05-21",
+ "items": [
+  {
+   "description": "किताब",
+   "quantity": "1",
+   "rate": "453.00",
+   "amount": "453.00"
+  },
+  {
+   "description": "कम्बल",
+   "quantity": "8",
+   "rate": "1666.00",
+   "amount": "13328.00"
+  },
+  {
+   "description": "दाल",
+   "quantity": "5",
+   "rate": "179.00",
+   "amount": "895.00"
+  },
+  {
+   "description": "कापी",
+   "quantity": "9",
+   "rate": "51.00",
+   "amount": "459.00"
+  },
+  {
+   "description": "बत्ती",
+   "quantity": "1",
+   "rate": "144.00",
+   "amount": "144.00"
+  }
+ ],
+ "subtotal": "15279.00",
+ "discount": "50.00",
+ "taxable": "15229.00",
+ "vat": "1979.77",
+ "total": "17208.77",
+ "_about": {
+  "layout": "B",
+  "font": "Kokila",
+  "condition": "photo"
+ }
+}

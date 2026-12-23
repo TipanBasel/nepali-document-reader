@@ -1,0 +1,38 @@
+{
+ "seller_name": "नमुना ट्रेडर्स",
+ "seller_pan": "327973693",
+ "buyer_name": "नमुना प्रा. लि.",
+ "buyer_pan": "194393804",
+ "bill_number": "8481",
+ "date_bs": "2082-11-13",
+ "items": [
+  {
+   "description": "बत्ती",
+   "quantity": "20",
+   "rate": "152.00",
+   "amount": "3040.00"
+  },
+  {
+   "description": "कलम",
+   "quantity": "15",
+   "rate": "21.00",
+   "amount": "315.00"
+  },
+  {
+   "description": "तेल",
+   "quantity": "16",
+   "rate": "260.00",
+   "amount": "4160.00"
+  }
+ ],
+ "subtotal": "7515.00",
+ "discount": "50.00",
+ "taxable": "7465.00",
+ "vat": "970.45",
+ "total": "8435.45",
+ "_about": {
+  "layout": "A",
+  "font": "Nirmala UI",
+  "condition": "hard"
+ }
+}

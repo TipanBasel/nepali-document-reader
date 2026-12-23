@@ -1,0 +1,38 @@
+{
+ "seller_name": "कर्णाली अर्गानिक पसल",
+ "seller_pan": "525352799",
+ "buyer_name": "विष्णु खड्का",
+ "buyer_pan": "227134634",
+ "bill_number": "9506",
+ "date_bs": "2082-05-06",
+ "items": [
+  {
+   "description": "घिउ",
+   "quantity": "1",
+   "rate": "1158.00",
+   "amount": "1158.00"
+  },
+  {
+   "description": "प्लास्टिक बाल्टी",
+   "quantity": "24",
+   "rate": "284.00",
+   "amount": "6816.00"
+  },
+  {
+   "description": "जुत्ता",
+   "quantity": "10",
+   "rate": "1942.00",
+   "amount": "19420.00"
+  }
+ ],
+ "subtotal": "27394.00",
+ "discount": "100.00",
+ "taxable": "27294.00",
+ "vat": "3548.22",
+ "total": "30842.22",
+ "_about": {
+  "layout": "D",
+  "font": "Aparajita",
+  "condition": "hard"
+ }
+}

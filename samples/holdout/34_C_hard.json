@@ -1,0 +1,32 @@
+{
+ "seller_name": "बागमती मेडिकल हल",
+ "seller_pan": "370469739",
+ "buyer_name": "विष्णु खड्का",
+ "buyer_pan": "178135742",
+ "bill_number": "2172",
+ "date_bs": "2081-07-23",
+ "items": [
+  {
+   "description": "झोला",
+   "quantity": "21",
+   "rate": "982.00",
+   "amount": "20622.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "8",
+   "rate": "428.00",
+   "amount": "3424.00"
+  }
+ ],
+ "subtotal": "24046.00",
+ "discount": null,
+ "taxable": "24046.00",
+ "vat": "3125.98",
+ "total": "27171.98",
+ "_about": {
+  "layout": "C",
+  "font": "Mangal",
+  "condition": "hard"
+ }
+}

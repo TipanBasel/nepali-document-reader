@@ -1,0 +1,56 @@
+{
+ "seller_name": "शुभलाभ जुत्ता घर",
+ "seller_pan": "380841121",
+ "buyer_name": "ज्ञानोदय विद्यालय",
+ "buyer_pan": "207034013",
+ "bill_number": "7359",
+ "date_bs": "2082-01-27",
+ "items": [
+  {
+   "description": "मिठाई",
+   "quantity": "3",
+   "rate": "640.00",
+   "amount": "1920.00"
+  },
+  {
+   "description": "कुर्सी",
+   "quantity": "24",
+   "rate": "2208.00",
+   "amount": "52992.00"
+  },
+  {
+   "description": "झोला",
+   "quantity": "3",
+   "rate": "998.00",
+   "amount": "2994.00"
+  },
+  {
+   "description": "मह",
+   "quantity": "7",
+   "rate": "884.00",
+   "amount": "6188.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "16",
+   "rate": "416.00",
+   "amount": "6656.00"
+  },
+  {
+   "description": "घिउ",
+   "quantity": "3",
+   "rate": "1141.00",
+   "amount": "3423.00"
+  }
+ ],
+ "subtotal": "74173.00",
+ "discount": null,
+ "taxable": "74173.00",
+ "vat": "9642.49",
+ "total": "83815.49",
+ "_about": {
+  "layout": "C",
+  "font": "Aparajita",
+  "condition": "hard"
+ }
+}

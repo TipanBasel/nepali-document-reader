@@ -1,0 +1,56 @@
+{
+ "seller_name": "बागमती मेडिकल हल",
+ "seller_pan": "505027758",
+ "buyer_name": "मीना राई",
+ "buyer_pan": "250406030",
+ "bill_number": "419",
+ "date_bs": "2081-05-10",
+ "items": [
+  {
+   "description": "औषधि",
+   "quantity": "19",
+   "rate": "135.00",
+   "amount": "2565.00"
+  },
+  {
+   "description": "मह",
+   "quantity": "15",
+   "rate": "882.00",
+   "amount": "13230.00"
+  },
+  {
+   "description": "जुत्ता",
+   "quantity": "18",
+   "rate": "1945.00",
+   "amount": "35010.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "21",
+   "rate": "98.00",
+   "amount": "2058.00"
+  },
+  {
+   "description": "ढोका",
+   "quantity": "24",
+   "rate": "8207.00",
+   "amount": "196968.00"
+  },
+  {
+   "description": "ऐना",
+   "quantity": "4",
+   "rate": "752.00",
+   "amount": "3008.00"
+  }
+ ],
+ "subtotal": "252839.00",
+ "discount": null,
+ "taxable": "252839.00",
+ "vat": "32869.07",
+ "total": "285708.07",
+ "_about": {
+  "layout": "D",
+  "font": "Nirmala UI",
+  "condition": "clean"
+ }
+}

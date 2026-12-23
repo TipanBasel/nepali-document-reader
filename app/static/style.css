@@ -1,0 +1,67 @@
+:root { --ink:#1d2733; --soft:#5a6776; --line:#d5dbe2; --back:#f3f5f7; --blue:#1f5fa8;
+  --red:#a92c23; --red-back:#fcebe9; --amber:#7d5200; --amber-back:#fdf3d8; --green:#1f6b43;
+  --green-back:#e5f4ec; }
+* { box-sizing:border-box; }
+[hidden] { display:none !important; }
+body { margin:0; color:var(--ink); background:var(--back);
+  font:16px/1.45 "Nirmala UI","Noto Sans Devanagari",system-ui,sans-serif; }
+header { display:flex; flex-wrap:wrap; gap:10px 20px; align-items:center; padding:12px 20px;
+  background:#fff; border-bottom:1px solid var(--line); }
+h1 { font-size:20px; margin:0 auto 0 0; }
+h2 { font-size:18px; margin:0; overflow-wrap:anywhere; }
+h3 { font-size:16px; margin:22px 0 8px; }
+a { color:var(--blue); }
+button,.button { font:inherit; padding:8px 14px; border:1px solid var(--line); border-radius:6px;
+  background:#fff; color:var(--ink); cursor:pointer; }
+.primary { background:var(--blue); border-color:var(--blue); color:#fff; }
+.danger { color:var(--red); margin-left:auto; }
+button:disabled,.button.busy { opacity:.55; cursor:default; }
+#upload { position:absolute; opacity:0; width:1px; height:1px; }
+.button:focus-within,button:focus-visible,a:focus-visible { outline:3px solid #8db8ea; outline-offset:2px; }
+#message { margin:0; padding:10px 20px; background:#e3edf9; }
+#message.error { background:var(--red-back); color:var(--red); }
+#layout { display:grid; grid-template-columns:240px minmax(0,1fr); }
+nav { background:#fff; border-right:1px solid var(--line); min-height:calc(100vh - 66px); }
+nav ul,#checks { list-style:none; margin:0; padding:0; }
+nav button { width:100%; border:0; border-bottom:1px solid var(--line); border-radius:0;
+  text-align:left; display:grid; gap:4px; justify-items:start; overflow-wrap:anywhere; }
+nav button[aria-current=true] { background:#e3edf9; }
+nav small { color:var(--soft); }
+.badge { font-size:13px; padding:1px 8px; border-radius:4px; white-space:nowrap; }
+.needs_review { background:var(--amber-back); color:var(--amber); }
+.looks_good { background:#e3edf9; color:var(--blue); }
+.approved { background:var(--green-back); color:var(--green); }
+#empty { max-width:520px; margin:12vh auto; padding:0 20px; }
+#review { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:20px; padding:20px;
+  align-items:start; }
+#photo { position:sticky; top:16px; max-height:calc(100vh - 32px); overflow:auto;
+  border:1px solid var(--line); background:#fff; }
+#image { display:block; width:100%; }
+#marker { position:absolute; border:3px solid #d9730d; background:#ffb02033; pointer-events:none; }
+form { background:#fff; border:1px solid var(--line); border-radius:8px; padding:18px; }
+#heading { display:flex; gap:12px; align-items:center; justify-content:space-between; margin-bottom:14px; }
+#unreadable { background:var(--amber-back); color:var(--amber); padding:10px 12px; border-radius:6px; }
+.field { display:grid; grid-template-columns:170px minmax(0,1fr); gap:2px 12px; align-items:center;
+  margin-bottom:8px; }
+.field small { color:var(--soft); display:block; }
+.note { grid-column:2; font-size:14px; color:var(--amber); }
+input { font:inherit; width:100%; padding:7px 9px; border:1px solid #aeb8c3; border-radius:5px; }
+input:focus { outline:3px solid #8db8ea; border-color:var(--blue); }
+.unsure input { background:var(--amber-back); }
+.wrong input { border-color:var(--red); background:var(--red-back); }
+.scroll { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; }
+th { text-align:left; font-size:14px; color:var(--soft); font-weight:400; }
+td { padding:3px 4px 3px 0; min-width:72px; } td:first-child { min-width:150px; }
+td:last-child { min-width:0; } td button { padding:6px 10px; }
+.number { text-align:right; font-variant-numeric:tabular-nums; }
+#add-row { margin-top:6px; }
+#checks li { padding:5px 0; border-bottom:1px solid var(--line); }
+#checks b { display:inline-block; min-width:92px; }
+.fail b { color:var(--red); } .pass b { color:var(--green); } .skipped b { color:var(--amber); }
+#actions { display:flex; gap:10px; flex-wrap:wrap; margin-top:20px; }
+@media (max-width:1000px) { #review { grid-template-columns:minmax(0,1fr); }
+  #photo { position:relative; top:0; max-height:55vh; } }
+@media (max-width:700px) { #layout { grid-template-columns:minmax(0,1fr); }
+  nav { min-height:0; max-height:180px; overflow:auto; border-bottom:1px solid var(--line); }
+  #review { padding:10px; } .field { grid-template-columns:minmax(0,1fr); } .note { grid-column:1; } }

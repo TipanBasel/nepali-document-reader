@@ -1,0 +1,32 @@
+{
+ "seller_name": "फेवा सप्लायर्स",
+ "seller_pan": "506114536",
+ "buyer_name": "गीता गुरुङ",
+ "buyer_pan": "120555959",
+ "bill_number": "2556",
+ "date_bs": "2082-11-17",
+ "items": [
+  {
+   "description": "कलम",
+   "quantity": "19",
+   "rate": "20.00",
+   "amount": "380.00"
+  },
+  {
+   "description": "कम्बल",
+   "quantity": "19",
+   "rate": "1676.00",
+   "amount": "31844.00"
+  }
+ ],
+ "subtotal": "32224.00",
+ "discount": null,
+ "taxable": "32224.00",
+ "vat": "4189.12",
+ "total": "36413.12",
+ "_about": {
+  "layout": "B",
+  "font": "Mangal",
+  "condition": "hard"
+ }
+}

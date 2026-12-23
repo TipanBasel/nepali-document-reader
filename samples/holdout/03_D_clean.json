@@ -1,0 +1,38 @@
+{
+ "seller_name": "बागमती मेडिकल हल",
+ "seller_pan": "512914140",
+ "buyer_name": "सरस्वती भट्टराई",
+ "buyer_pan": "227994356",
+ "bill_number": "4119",
+ "date_bs": "2082-07-21",
+ "items": [
+  {
+   "description": "प्लास्टिक बाल्टी",
+   "quantity": "4",
+   "rate": "278.00",
+   "amount": "1112.00"
+  },
+  {
+   "description": "जुत्ता",
+   "quantity": "23",
+   "rate": "1957.00",
+   "amount": "45011.00"
+  },
+  {
+   "description": "घिउ",
+   "quantity": "13",
+   "rate": "1151.00",
+   "amount": "14963.00"
+  }
+ ],
+ "subtotal": "61086.00",
+ "discount": "100.00",
+ "taxable": "60986.00",
+ "vat": "7928.18",
+ "total": "68914.18",
+ "_about": {
+  "layout": "D",
+  "font": "Aparajita",
+  "condition": "clean"
+ }
+}

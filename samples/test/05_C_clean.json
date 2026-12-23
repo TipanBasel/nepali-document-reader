@@ -1,0 +1,44 @@
+{
+ "seller_name": "सगरमाथा स्टेशनरी",
+ "seller_pan": "467012511",
+ "buyer_name": "हरि प्रसाद अधिकारी",
+ "buyer_pan": "235075598",
+ "bill_number": "832",
+ "date_bs": "2082-01-07",
+ "items": [
+  {
+   "description": "कापी",
+   "quantity": "24",
+   "rate": "58.00",
+   "amount": "1392.00"
+  },
+  {
+   "description": "रङ",
+   "quantity": "17",
+   "rate": "1233.00",
+   "amount": "20961.00"
+  },
+  {
+   "description": "चिया पत्ती",
+   "quantity": "16",
+   "rate": "311.00",
+   "amount": "4976.00"
+  },
+  {
+   "description": "पङ्खा",
+   "quantity": "14",
+   "rate": "2349.00",
+   "amount": "32886.00"
+  }
+ ],
+ "subtotal": "60215.00",
+ "discount": null,
+ "taxable": "60215.00",
+ "vat": "7827.95",
+ "total": "68042.95",
+ "_about": {
+  "layout": "C",
+  "font": "Kokila",
+  "condition": "clean"
+ }
+}

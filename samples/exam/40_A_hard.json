@@ -1,0 +1,44 @@
+{
+ "seller_name": "तिलिचो फर्निचर",
+ "seller_pan": "593519176",
+ "buyer_name": "दीपक चौधरी",
+ "buyer_pan": "281644305",
+ "bill_number": "9584",
+ "date_bs": "2081-10-29",
+ "items": [
+  {
+   "description": "झोला",
+   "quantity": "23",
+   "rate": "986.00",
+   "amount": "22678.00"
+  },
+  {
+   "description": "मह",
+   "quantity": "2",
+   "rate": "880.00",
+   "amount": "1760.00"
+  },
+  {
+   "description": "प्लास्टिक बाल्टी",
+   "quantity": "17",
+   "rate": "276.00",
+   "amount": "4692.00"
+  },
+  {
+   "description": "कुर्सी",
+   "quantity": "14",
+   "rate": "2205.00",
+   "amount": "30870.00"
+  }
+ ],
+ "subtotal": "60000.00",
+ "discount": "100.00",
+ "taxable": "59900.00",
+ "vat": "7787.00",
+ "total": "67687.00",
+ "_about": {
+  "layout": "A",
+  "font": "Aparajita",
+  "condition": "hard"
+ }
+}

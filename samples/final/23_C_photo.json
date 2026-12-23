@@ -1,0 +1,32 @@
+{
+ "seller_name": "फेवा सप्लायर्स",
+ "seller_pan": "592592073",
+ "buyer_name": "नमुना प्रा. लि.",
+ "buyer_pan": "178456949",
+ "bill_number": "350",
+ "date_bs": "2081-06-05",
+ "items": [
+  {
+   "description": "बत्ती",
+   "quantity": "5",
+   "rate": "159.00",
+   "amount": "795.00"
+  },
+  {
+   "description": "चामल",
+   "quantity": "22",
+   "rate": "1855.00",
+   "amount": "40810.00"
+  }
+ ],
+ "subtotal": "41605.00",
+ "discount": "100.00",
+ "taxable": "41505.00",
+ "vat": "5395.65",
+ "total": "46900.65",
+ "_about": {
+  "layout": "C",
+  "font": "Utsaah",
+  "condition": "photo"
+ }
+}

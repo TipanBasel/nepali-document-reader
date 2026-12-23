@@ -1,0 +1,32 @@
+{
+ "seller_name": "लुम्बिनी पुस्तक पसल",
+ "seller_pan": "527832484",
+ "buyer_name": "एभरेष्ट स्कुल",
+ "buyer_pan": "227916222",
+ "bill_number": "6087",
+ "date_bs": "2081-05-19",
+ "items": [
+  {
+   "description": "कम्बल",
+   "quantity": "7",
+   "rate": "1679.00",
+   "amount": "11753.00"
+  },
+  {
+   "description": "किताब",
+   "quantity": "9",
+   "rate": "442.00",
+   "amount": "3978.00"
+  }
+ ],
+ "subtotal": "15731.00",
+ "discount": "100.00",
+ "taxable": "15631.00",
+ "vat": "2032.03",
+ "total": "17663.03",
+ "_about": {
+  "layout": "C",
+  "font": "Utsaah",
+  "condition": "photo"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "seller_name": "श्री गणेश किराना पसल",
+ "seller_pan": "404533857",
+ "buyer_name": "राम बहादुर थापा",
+ "buyer_pan": "290670283",
+ "bill_number": "1154",
+ "date_bs": "2082-01-07",
+ "items": [
+  {
+   "description": "तार",
+   "quantity": "13",
+   "rate": "81.00",
+   "amount": "1053.00"
+  },
+  {
+   "description": "किताब",
+   "quantity": "21",
+   "rate": "453.00",
+   "amount": "9513.00"
+  },
+  {
+   "description": "कलम",
+   "quantity": "23",
+   "rate": "26.00",
+   "amount": "598.00"
+  },
+  {
+   "description": "कापी",
+   "quantity": "2",
+   "rate": "52.00",
+   "amount": "104.00"
+  },
+  {
+   "description": "पङ्खा",
+   "quantity": "14",
+   "rate": "2343.00",
+   "amount": "32802.00"
+  }
+ ],
+ "subtotal": "44070.00",
+ "discount": "50.00",
+ "taxable": "44020.00",
+ "vat": "5722.60",
+ "total": "49742.60",
+ "_about": {
+  "layout": "C",
+  "font": "Mangal",
+  "condition": "photo"
+ }
+}

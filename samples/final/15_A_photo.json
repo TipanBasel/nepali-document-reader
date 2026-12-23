@@ -1,0 +1,32 @@
+{
+ "seller_name": "जनता कपडा पसल",
+ "seller_pan": "613074099",
+ "buyer_name": "नमुना प्रा. लि.",
+ "buyer_pan": "258775085",
+ "bill_number": "4028",
+ "date_bs": "2081-05-01",
+ "items": [
+  {
+   "description": "चामल",
+   "quantity": "1",
+   "rate": "1849.00",
+   "amount": "1849.00"
+  },
+  {
+   "description": "चिनी",
+   "quantity": "23",
+   "rate": "97.00",
+   "amount": "2231.00"
+  }
+ ],
+ "subtotal": "4080.00",
+ "discount": "50.00",
+ "taxable": "4030.00",
+ "vat": "523.90",
+ "total": "4553.90",
+ "_about": {
+  "layout": "A",
+  "font": "Kokila",
+  "condition": "photo"
+ }
+}

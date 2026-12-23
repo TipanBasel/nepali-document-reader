@@ -1,0 +1,50 @@
+{
+ "seller_name": "फेवा सप्लायर्स",
+ "seller_pan": "368035385",
+ "buyer_name": "गीता गुरुङ",
+ "buyer_pan": "242436821",
+ "bill_number": "4712",
+ "date_bs": "2082-10-18",
+ "items": [
+  {
+   "description": "चिनी",
+   "quantity": "21",
+   "rate": "86.00",
+   "amount": "1806.00"
+  },
+  {
+   "description": "तेल",
+   "quantity": "24",
+   "rate": "272.00",
+   "amount": "6528.00"
+  },
+  {
+   "description": "पङ्खा",
+   "quantity": "18",
+   "rate": "2350.00",
+   "amount": "42300.00"
+  },
+  {
+   "description": "दाल",
+   "quantity": "11",
+   "rate": "182.00",
+   "amount": "2002.00"
+  },
+  {
+   "description": "कापी",
+   "quantity": "9",
+   "rate": "51.00",
+   "amount": "459.00"
+  }
+ ],
+ "subtotal": "53095.00",
+ "discount": "100.00",
+ "taxable": "52995.00",
+ "vat": "6889.35",
+ "total": "59884.35",
+ "_about": {
+  "layout": "B",
+  "font": "Nirmala UI",
+  "condition": "hard"
+ }
+}

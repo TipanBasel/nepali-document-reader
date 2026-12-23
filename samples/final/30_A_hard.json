@@ -1,0 +1,56 @@
+{
+ "seller_name": "लुम्बिनी पुस्तक पसल",
+ "seller_pan": "581894294",
+ "buyer_name": "एभरेष्ट स्कुल",
+ "buyer_pan": "292301431",
+ "bill_number": "431",
+ "date_bs": "2081-10-21",
+ "items": [
+  {
+   "description": "तेल",
+   "quantity": "10",
+   "rate": "267.00",
+   "amount": "2670.00"
+  },
+  {
+   "description": "कलम",
+   "quantity": "6",
+   "rate": "17.00",
+   "amount": "102.00"
+  },
+  {
+   "description": "किताब",
+   "quantity": "17",
+   "rate": "451.00",
+   "amount": "7667.00"
+  },
+  {
+   "description": "तार",
+   "quantity": "4",
+   "rate": "87.00",
+   "amount": "348.00"
+  },
+  {
+   "description": "चिया पत्ती",
+   "quantity": "10",
+   "rate": "318.00",
+   "amount": "3180.00"
+  },
+  {
+   "description": "सिमेन्ट",
+   "quantity": "1",
+   "rate": "774.00",
+   "amount": "774.00"
+  }
+ ],
+ "subtotal": "14741.00",
+ "discount": null,
+ "taxable": "14741.00",
+ "vat": "1916.33",
+ "total": "16657.33",
+ "_about": {
+  "layout": "A",
+  "font": "Mangal",
+  "condition": "hard"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "seller_name": "नमुना ट्रेडर्स",
+ "seller_pan": "561025548",
+ "buyer_name": "सीता शर्मा",
+ "buyer_pan": "148122541",
+ "bill_number": "5585",
+ "date_bs": "2082-09-20",
+ "items": [
+  {
+   "description": "चामल",
+   "quantity": "9",
+   "rate": "1852.00",
+   "amount": "16668.00"
+  },
+  {
+   "description": "सिमेन्ट",
+   "quantity": "14",
+   "rate": "774.00",
+   "amount": "10836.00"
+  },
+  {
+   "description": "किताब",
+   "quantity": "11",
+   "rate": "455.00",
+   "amount": "5005.00"
+  }
+ ],
+ "subtotal": "32509.00",
+ "discount": "50.00",
+ "taxable": "32459.00",
+ "vat": "4219.67",
+ "total": "36678.67",
+ "_about": {
+  "layout": "A",
+  "font": "Utsaah",
+  "condition": "photo"
+ }
+}

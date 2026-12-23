@@ -1,0 +1,56 @@
+{
+ "seller_name": "तिलिचो फर्निचर",
+ "seller_pan": "391909984",
+ "buyer_name": "सरस्वती भट्टराई",
+ "buyer_pan": "174926266",
+ "bill_number": "2527",
+ "date_bs": "2081-08-18",
+ "items": [
+  {
+   "description": "झोला",
+   "quantity": "13",
+   "rate": "989.00",
+   "amount": "12857.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "1",
+   "rate": "96.00",
+   "amount": "96.00"
+  },
+  {
+   "description": "कुर्सी",
+   "quantity": "21",
+   "rate": "2200.00",
+   "amount": "46200.00"
+  },
+  {
+   "description": "मिठाई",
+   "quantity": "20",
+   "rate": "633.00",
+   "amount": "12660.00"
+  },
+  {
+   "description": "औषधि",
+   "quantity": "7",
+   "rate": "135.00",
+   "amount": "945.00"
+  },
+  {
+   "description": "ढोका",
+   "quantity": "6",
+   "rate": "8206.00",
+   "amount": "49236.00"
+  }
+ ],
+ "subtotal": "121994.00",
+ "discount": null,
+ "taxable": "121994.00",
+ "vat": "15859.22",
+ "total": "137853.22",
+ "_about": {
+  "layout": "B",
+  "font": "Mangal",
+  "condition": "hard"
+ }
+}

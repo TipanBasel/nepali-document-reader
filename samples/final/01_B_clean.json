@@ -1,0 +1,44 @@
+{
+ "seller_name": "सगरमाथा स्टेशनरी",
+ "seller_pan": "376652224",
+ "buyer_name": "सीता शर्मा",
+ "buyer_pan": "191099814",
+ "bill_number": "4573",
+ "date_bs": "2082-10-06",
+ "items": [
+  {
+   "description": "चिया पत्ती",
+   "quantity": "14",
+   "rate": "312.00",
+   "amount": "4368.00"
+  },
+  {
+   "description": "चिनी",
+   "quantity": "4",
+   "rate": "102.00",
+   "amount": "408.00"
+  },
+  {
+   "description": "कम्बल",
+   "quantity": "24",
+   "rate": "1682.00",
+   "amount": "40368.00"
+  },
+  {
+   "description": "बत्ती",
+   "quantity": "21",
+   "rate": "141.00",
+   "amount": "2961.00"
+  }
+ ],
+ "subtotal": "48105.00",
+ "discount": "50.00",
+ "taxable": "48055.00",
+ "vat": "6247.15",
+ "total": "54302.15",
+ "_about": {
+  "layout": "B",
+  "font": "Nirmala UI",
+  "condition": "clean"
+ }
+}

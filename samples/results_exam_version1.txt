@@ -1,0 +1,39 @@
+
+By condition
+  clean          86.8%  (350/403)
+  photo          82.6%  (333/403)
+  hard           74.5%  (318/427)
+
+By layout
+  A              79.9%  (235/294)
+  B              84.8%  (239/282)
+  C              84.6%  (275/325)
+  D              75.9%  (252/332)
+
+By font
+  Sanskrit Text  78.3%  (253/323)
+  Nirmala UI     91.4%  (286/313)
+  Aparajita      61.4%  (188/306)
+  Kokila         94.2%  (274/291)
+
+By field
+  seller_name    95.8%  (46/48)
+  buyer_name     62.5%  (30/48)
+  seller_pan     72.9%  (35/48)
+  buyer_pan      64.6%  (31/48)
+  bill_number    77.1%  (37/48)
+  date_bs        91.7%  (44/48)
+  subtotal       85.4%  (41/48)
+  taxable        83.3%  (40/48)
+  vat            66.7%  (32/48)
+  total          54.2%  (26/48)
+  description    78.0%  (142/182)
+  quantity       87.4%  (159/182)
+  rate           86.8%  (158/182)
+  amount         86.8%  (158/182)
+  discount       88.0%  (22/25)
+
+All fields       81.2%  (1001/1233)
+Bills with every number, date and PAN right: 12/48
+Bills with a wrong number that were sent for review: 36/36
+Correct bills sent for review by mistake: 5/12

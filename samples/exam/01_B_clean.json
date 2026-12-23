@@ -1,0 +1,44 @@
+{
+ "seller_name": "कर्णाली अर्गानिक पसल",
+ "seller_pan": "486476123",
+ "buyer_name": "विष्णु खड्का",
+ "buyer_pan": "272882624",
+ "bill_number": "1855",
+ "date_bs": "2082-05-11",
+ "items": [
+  {
+   "description": "औषधि",
+   "quantity": "5",
+   "rate": "129.00",
+   "amount": "645.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "6",
+   "rate": "418.00",
+   "amount": "2508.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "14",
+   "rate": "103.00",
+   "amount": "1442.00"
+  },
+  {
+   "description": "मिठाई",
+   "quantity": "13",
+   "rate": "644.00",
+   "amount": "8372.00"
+  }
+ ],
+ "subtotal": "12967.00",
+ "discount": "100.00",
+ "taxable": "12867.00",
+ "vat": "1672.71",
+ "total": "14539.71",
+ "_about": {
+  "layout": "B",
+  "font": "Sanskrit Text",
+  "condition": "clean"
+ }
+}

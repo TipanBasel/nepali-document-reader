@@ -1,0 +1,50 @@
+{
+ "seller_name": "कर्णाली अर्गानिक पसल",
+ "seller_pan": "486280267",
+ "buyer_name": "ज्ञानोदय विद्यालय",
+ "buyer_pan": "153215401",
+ "bill_number": "7107",
+ "date_bs": "2081-07-03",
+ "items": [
+  {
+   "description": "टेबल",
+   "quantity": "11",
+   "rate": "5393.00",
+   "amount": "59323.00"
+  },
+  {
+   "description": "घिउ",
+   "quantity": "12",
+   "rate": "1154.00",
+   "amount": "13848.00"
+  },
+  {
+   "description": "जुत्ता",
+   "quantity": "14",
+   "rate": "1958.00",
+   "amount": "27412.00"
+  },
+  {
+   "description": "प्लास्टिक बाल्टी",
+   "quantity": "20",
+   "rate": "290.00",
+   "amount": "5800.00"
+  },
+  {
+   "description": "झोला",
+   "quantity": "15",
+   "rate": "991.00",
+   "amount": "14865.00"
+  }
+ ],
+ "subtotal": "121248.00",
+ "discount": null,
+ "taxable": "121248.00",
+ "vat": "15762.24",
+ "total": "137010.24",
+ "_about": {
+  "layout": "B",
+  "font": "Nirmala UI",
+  "condition": "photo"
+ }
+}

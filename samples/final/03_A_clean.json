@@ -1,0 +1,56 @@
+{
+ "seller_name": "श्री गणेश किराना पसल",
+ "seller_pan": "482993999",
+ "buyer_name": "नमुना प्रा. लि.",
+ "buyer_pan": "103450215",
+ "bill_number": "4895",
+ "date_bs": "2081-10-25",
+ "items": [
+  {
+   "description": "बत्ती",
+   "quantity": "25",
+   "rate": "159.00",
+   "amount": "3975.00"
+  },
+  {
+   "description": "किताब",
+   "quantity": "2",
+   "rate": "445.00",
+   "amount": "890.00"
+  },
+  {
+   "description": "साबुन",
+   "quantity": "4",
+   "rate": "47.00",
+   "amount": "188.00"
+  },
+  {
+   "description": "चिया पत्ती",
+   "quantity": "7",
+   "rate": "321.00",
+   "amount": "2247.00"
+  },
+  {
+   "description": "रङ",
+   "quantity": "11",
+   "rate": "1235.00",
+   "amount": "13585.00"
+  },
+  {
+   "description": "पङ्खा",
+   "quantity": "4",
+   "rate": "2351.00",
+   "amount": "9404.00"
+  }
+ ],
+ "subtotal": "30289.00",
+ "discount": "50.00",
+ "taxable": "30239.00",
+ "vat": "3931.07",
+ "total": "34170.07",
+ "_about": {
+  "layout": "A",
+  "font": "Kokila",
+  "condition": "clean"
+ }
+}

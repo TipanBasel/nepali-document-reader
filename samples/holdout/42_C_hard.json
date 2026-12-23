@@ -1,0 +1,32 @@
+{
+ "seller_name": "बागमती मेडिकल हल",
+ "seller_pan": "513999163",
+ "buyer_name": "ज्ञानोदय विद्यालय",
+ "buyer_pan": "112872606",
+ "bill_number": "8026",
+ "date_bs": "2082-12-05",
+ "items": [
+  {
+   "description": "टेबल",
+   "quantity": "6",
+   "rate": "5403.00",
+   "amount": "32418.00"
+  },
+  {
+   "description": "मह",
+   "quantity": "3",
+   "rate": "869.00",
+   "amount": "2607.00"
+  }
+ ],
+ "subtotal": "35025.00",
+ "discount": null,
+ "taxable": "35025.00",
+ "vat": "4553.25",
+ "total": "39578.25",
+ "_about": {
+  "layout": "C",
+  "font": "Nirmala UI",
+  "condition": "hard"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "seller_name": "कर्णाली अर्गानिक पसल",
+ "seller_pan": "398246118",
+ "buyer_name": "ज्ञानोदय विद्यालय",
+ "buyer_pan": "284200465",
+ "bill_number": "4343",
+ "date_bs": "2082-09-25",
+ "items": [
+  {
+   "description": "ऐना",
+   "quantity": "2",
+   "rate": "769.00",
+   "amount": "1538.00"
+  },
+  {
+   "description": "कुर्सी",
+   "quantity": "25",
+   "rate": "2205.00",
+   "amount": "55125.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "13",
+   "rate": "104.00",
+   "amount": "1352.00"
+  }
+ ],
+ "subtotal": "58015.00",
+ "discount": null,
+ "taxable": "58015.00",
+ "vat": "7541.95",
+ "total": "65556.95",
+ "_about": {
+  "layout": "A",
+  "font": "Mangal",
+  "condition": "hard"
+ }
+}

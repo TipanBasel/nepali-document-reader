@@ -1,0 +1,56 @@
+{
+ "seller_name": "बागमती मेडिकल हल",
+ "seller_pan": "315817703",
+ "buyer_name": "विष्णु खड्का",
+ "buyer_pan": "228579441",
+ "bill_number": "8193",
+ "date_bs": "2082-02-25",
+ "items": [
+  {
+   "description": "औषधि",
+   "quantity": "1",
+   "rate": "141.00",
+   "amount": "141.00"
+  },
+  {
+   "description": "जुत्ता",
+   "quantity": "4",
+   "rate": "1955.00",
+   "amount": "7820.00"
+  },
+  {
+   "description": "मह",
+   "quantity": "2",
+   "rate": "875.00",
+   "amount": "1750.00"
+  },
+  {
+   "description": "घिउ",
+   "quantity": "23",
+   "rate": "1144.00",
+   "amount": "26312.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "2",
+   "rate": "424.00",
+   "amount": "848.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "9",
+   "rate": "109.00",
+   "amount": "981.00"
+  }
+ ],
+ "subtotal": "37852.00",
+ "discount": "50.00",
+ "taxable": "37802.00",
+ "vat": "4914.26",
+ "total": "42716.26",
+ "_about": {
+  "layout": "D",
+  "font": "Aparajita",
+  "condition": "clean"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "seller_name": "जनता कपडा पसल",
+ "seller_pan": "474948103",
+ "buyer_name": "गीता गुरुङ",
+ "buyer_pan": "119007906",
+ "bill_number": "2894",
+ "date_bs": "2082-03-15",
+ "items": [
+  {
+   "description": "चामल",
+   "quantity": "3",
+   "rate": "1856.00",
+   "amount": "5568.00"
+  },
+  {
+   "description": "तेल",
+   "quantity": "19",
+   "rate": "257.00",
+   "amount": "4883.00"
+  },
+  {
+   "description": "बत्ती",
+   "quantity": "11",
+   "rate": "147.00",
+   "amount": "1617.00"
+  },
+  {
+   "description": "कम्बल",
+   "quantity": "14",
+   "rate": "1666.00",
+   "amount": "23324.00"
+  }
+ ],
+ "subtotal": "35392.00",
+ "discount": "100.00",
+ "taxable": "35292.00",
+ "vat": "4587.96",
+ "total": "39879.96",
+ "_about": {
+  "layout": "C",
+  "font": "Nirmala UI",
+  "condition": "hard"
+ }
+}

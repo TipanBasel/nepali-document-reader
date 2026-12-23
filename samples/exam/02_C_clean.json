@@ -1,0 +1,50 @@
+{
+ "seller_name": "बागमती मेडिकल हल",
+ "seller_pan": "586886331",
+ "buyer_name": "ज्ञानोदय विद्यालय",
+ "buyer_pan": "245494066",
+ "bill_number": "7550",
+ "date_bs": "2082-05-11",
+ "items": [
+  {
+   "description": "घिउ",
+   "quantity": "20",
+   "rate": "1151.00",
+   "amount": "23020.00"
+  },
+  {
+   "description": "मिठाई",
+   "quantity": "18",
+   "rate": "638.00",
+   "amount": "11484.00"
+  },
+  {
+   "description": "ऐना",
+   "quantity": "9",
+   "rate": "769.00",
+   "amount": "6921.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "2",
+   "rate": "97.00",
+   "amount": "194.00"
+  },
+  {
+   "description": "जुत्ता",
+   "quantity": "8",
+   "rate": "1951.00",
+   "amount": "15608.00"
+  }
+ ],
+ "subtotal": "57227.00",
+ "discount": "100.00",
+ "taxable": "57127.00",
+ "vat": "7426.51",
+ "total": "64553.51",
+ "_about": {
+  "layout": "C",
+  "font": "Sanskrit Text",
+  "condition": "clean"
+ }
+}

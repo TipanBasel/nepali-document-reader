@@ -1,0 +1,38 @@
+{
+ "seller_name": "लुम्बिनी पुस्तक पसल",
+ "seller_pan": "539713854",
+ "buyer_name": "राम बहादुर थापा",
+ "buyer_pan": "109767655",
+ "bill_number": "3829",
+ "date_bs": "2081-04-04",
+ "items": [
+  {
+   "description": "चामल",
+   "quantity": "17",
+   "rate": "1847.00",
+   "amount": "31399.00"
+  },
+  {
+   "description": "रङ",
+   "quantity": "16",
+   "rate": "1247.00",
+   "amount": "19952.00"
+  },
+  {
+   "description": "कम्बल",
+   "quantity": "16",
+   "rate": "1675.00",
+   "amount": "26800.00"
+  }
+ ],
+ "subtotal": "78151.00",
+ "discount": null,
+ "taxable": "78151.00",
+ "vat": "10159.63",
+ "total": "88310.63",
+ "_about": {
+  "layout": "A",
+  "font": "Kokila",
+  "condition": "photo"
+ }
+}

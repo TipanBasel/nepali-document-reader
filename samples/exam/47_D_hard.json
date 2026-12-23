@@ -1,0 +1,38 @@
+{
+ "seller_name": "कर्णाली अर्गानिक पसल",
+ "seller_pan": "532908257",
+ "buyer_name": "दीपक चौधरी",
+ "buyer_pan": "270992142",
+ "bill_number": "8670",
+ "date_bs": "2081-03-11",
+ "items": [
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "9",
+   "rate": "98.00",
+   "amount": "882.00"
+  },
+  {
+   "description": "औषधि",
+   "quantity": "18",
+   "rate": "131.00",
+   "amount": "2358.00"
+  },
+  {
+   "description": "घिउ",
+   "quantity": "18",
+   "rate": "1143.00",
+   "amount": "20574.00"
+  }
+ ],
+ "subtotal": "23814.00",
+ "discount": "100.00",
+ "taxable": "23714.00",
+ "vat": "3082.82",
+ "total": "26796.82",
+ "_about": {
+  "layout": "D",
+  "font": "Kokila",
+  "condition": "hard"
+ }
+}

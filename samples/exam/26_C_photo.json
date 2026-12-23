@@ -1,0 +1,50 @@
+{
+ "seller_name": "शुभलाभ जुत्ता घर",
+ "seller_pan": "542884301",
+ "buyer_name": "सरस्वती भट्टराई",
+ "buyer_pan": "130299637",
+ "bill_number": "5125",
+ "date_bs": "2081-03-18",
+ "items": [
+  {
+   "description": "ऐना",
+   "quantity": "8",
+   "rate": "756.00",
+   "amount": "6048.00"
+  },
+  {
+   "description": "ढोका",
+   "quantity": "22",
+   "rate": "8192.00",
+   "amount": "180224.00"
+  },
+  {
+   "description": "मिठाई",
+   "quantity": "20",
+   "rate": "634.00",
+   "amount": "12680.00"
+  },
+  {
+   "description": "मह",
+   "quantity": "1",
+   "rate": "867.00",
+   "amount": "867.00"
+  },
+  {
+   "description": "औषधि",
+   "quantity": "3",
+   "rate": "135.00",
+   "amount": "405.00"
+  }
+ ],
+ "subtotal": "200224.00",
+ "discount": null,
+ "taxable": "200224.00",
+ "vat": "26029.12",
+ "total": "226253.12",
+ "_about": {
+  "layout": "C",
+  "font": "Aparajita",
+  "condition": "photo"
+ }
+}

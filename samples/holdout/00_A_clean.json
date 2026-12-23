@@ -1,0 +1,50 @@
+{
+ "seller_name": "तिलिचो फर्निचर",
+ "seller_pan": "472480553",
+ "buyer_name": "विष्णु खड्का",
+ "buyer_pan": "107680121",
+ "bill_number": "4241",
+ "date_bs": "2081-02-27",
+ "items": [
+  {
+   "description": "टेबल",
+   "quantity": "4",
+   "rate": "5394.00",
+   "amount": "21576.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "17",
+   "rate": "114.00",
+   "amount": "1938.00"
+  },
+  {
+   "description": "औषधि",
+   "quantity": "25",
+   "rate": "144.00",
+   "amount": "3600.00"
+  },
+  {
+   "description": "कुर्सी",
+   "quantity": "22",
+   "rate": "2197.00",
+   "amount": "48334.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "5",
+   "rate": "417.00",
+   "amount": "2085.00"
+  }
+ ],
+ "subtotal": "77533.00",
+ "discount": null,
+ "taxable": "77533.00",
+ "vat": "10079.29",
+ "total": "87612.29",
+ "_about": {
+  "layout": "A",
+  "font": "Aparajita",
+  "condition": "clean"
+ }
+}

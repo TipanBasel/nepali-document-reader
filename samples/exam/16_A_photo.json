@@ -1,0 +1,56 @@
+{
+ "seller_name": "जानकी मिठाई भण्डार",
+ "seller_pan": "319788940",
+ "buyer_name": "सरस्वती भट्टराई",
+ "buyer_pan": "196519199",
+ "bill_number": "8229",
+ "date_bs": "2082-02-17",
+ "items": [
+  {
+   "description": "कुर्सी",
+   "quantity": "21",
+   "rate": "2195.00",
+   "amount": "46095.00"
+  },
+  {
+   "description": "झोला",
+   "quantity": "2",
+   "rate": "986.00",
+   "amount": "1972.00"
+  },
+  {
+   "description": "घिउ",
+   "quantity": "3",
+   "rate": "1148.00",
+   "amount": "3444.00"
+  },
+  {
+   "description": "ऐना",
+   "quantity": "19",
+   "rate": "769.00",
+   "amount": "14611.00"
+  },
+  {
+   "description": "टेबल",
+   "quantity": "15",
+   "rate": "5400.00",
+   "amount": "81000.00"
+  },
+  {
+   "description": "जुत्ता",
+   "quantity": "1",
+   "rate": "1959.00",
+   "amount": "1959.00"
+  }
+ ],
+ "subtotal": "149081.00",
+ "discount": "50.00",
+ "taxable": "149031.00",
+ "vat": "19374.03",
+ "total": "168405.03",
+ "_about": {
+  "layout": "A",
+  "font": "Sanskrit Text",
+  "condition": "photo"
+ }
+}

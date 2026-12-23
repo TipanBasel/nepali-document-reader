@@ -1,0 +1,44 @@
+{
+ "seller_name": "फेवा सप्लायर्स",
+ "seller_pan": "391505556",
+ "buyer_name": "एभरेष्ट स्कुल",
+ "buyer_pan": "208425951",
+ "bill_number": "4248",
+ "date_bs": "2081-10-10",
+ "items": [
+  {
+   "description": "चामल",
+   "quantity": "17",
+   "rate": "1845.00",
+   "amount": "31365.00"
+  },
+  {
+   "description": "सिमेन्ट",
+   "quantity": "11",
+   "rate": "775.00",
+   "amount": "8525.00"
+  },
+  {
+   "description": "दाल",
+   "quantity": "19",
+   "rate": "171.00",
+   "amount": "3249.00"
+  },
+  {
+   "description": "किताब",
+   "quantity": "20",
+   "rate": "443.00",
+   "amount": "8860.00"
+  }
+ ],
+ "subtotal": "51999.00",
+ "discount": null,
+ "taxable": "51999.00",
+ "vat": "6759.87",
+ "total": "58758.87",
+ "_about": {
+  "layout": "C",
+  "font": "Nirmala UI",
+  "condition": "photo"
+ }
+}

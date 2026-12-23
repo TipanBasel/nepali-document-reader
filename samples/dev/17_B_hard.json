@@ -1,0 +1,32 @@
+{
+ "seller_name": "हिमाल इलेक्ट्रोनिक्स",
+ "seller_pan": "428340983",
+ "buyer_name": "राम बहादुर थापा",
+ "buyer_pan": "255637330",
+ "bill_number": "8261",
+ "date_bs": "2082-06-05",
+ "items": [
+  {
+   "description": "रङ",
+   "quantity": "6",
+   "rate": "1239.00",
+   "amount": "7434.00"
+  },
+  {
+   "description": "तार",
+   "quantity": "19",
+   "rate": "83.00",
+   "amount": "1577.00"
+  }
+ ],
+ "subtotal": "9011.00",
+ "discount": null,
+ "taxable": "9011.00",
+ "vat": "1171.43",
+ "total": "10182.43",
+ "_about": {
+  "layout": "B",
+  "font": "Nirmala UI",
+  "condition": "hard"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "seller_name": "जानकी मिठाई भण्डार",
+ "seller_pan": "432534385",
+ "buyer_name": "दीपक चौधरी",
+ "buyer_pan": "236349244",
+ "bill_number": "710",
+ "date_bs": "2082-06-15",
+ "items": [
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "14",
+   "rate": "104.00",
+   "amount": "1456.00"
+  },
+  {
+   "description": "ढोका",
+   "quantity": "22",
+   "rate": "8195.00",
+   "amount": "180290.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "3",
+   "rate": "420.00",
+   "amount": "1260.00"
+  }
+ ],
+ "subtotal": "183006.00",
+ "discount": "100.00",
+ "taxable": "182906.00",
+ "vat": "23777.78",
+ "total": "206683.78",
+ "_about": {
+  "layout": "D",
+  "font": "Sanskrit Text",
+  "condition": "clean"
+ }
+}

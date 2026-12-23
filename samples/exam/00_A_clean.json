@@ -1,0 +1,32 @@
+{
+ "seller_name": "जानकी मिठाई भण्डार",
+ "seller_pan": "490119785",
+ "buyer_name": "सरस्वती भट्टराई",
+ "buyer_pan": "252067948",
+ "bill_number": "8799",
+ "date_bs": "2081-10-05",
+ "items": [
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "20",
+   "rate": "101.00",
+   "amount": "2020.00"
+  },
+  {
+   "description": "जुत्ता",
+   "quantity": "8",
+   "rate": "1945.00",
+   "amount": "15560.00"
+  }
+ ],
+ "subtotal": "17580.00",
+ "discount": null,
+ "taxable": "17580.00",
+ "vat": "2285.40",
+ "total": "19865.40",
+ "_about": {
+  "layout": "A",
+  "font": "Sanskrit Text",
+  "condition": "clean"
+ }
+}

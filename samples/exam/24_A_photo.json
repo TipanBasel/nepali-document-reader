@@ -1,0 +1,32 @@
+{
+ "seller_name": "तिलिचो फर्निचर",
+ "seller_pan": "389160148",
+ "buyer_name": "ज्ञानोदय विद्यालय",
+ "buyer_pan": "172722489",
+ "bill_number": "9733",
+ "date_bs": "2082-11-12",
+ "items": [
+  {
+   "description": "झोला",
+   "quantity": "20",
+   "rate": "997.00",
+   "amount": "19940.00"
+  },
+  {
+   "description": "मिठाई",
+   "quantity": "15",
+   "rate": "648.00",
+   "amount": "9720.00"
+  }
+ ],
+ "subtotal": "29660.00",
+ "discount": "50.00",
+ "taxable": "29610.00",
+ "vat": "3849.30",
+ "total": "33459.30",
+ "_about": {
+  "layout": "A",
+  "font": "Aparajita",
+  "condition": "photo"
+ }
+}

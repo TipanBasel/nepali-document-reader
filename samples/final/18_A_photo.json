@@ -1,0 +1,32 @@
+{
+ "seller_name": "फेवा सप्लायर्स",
+ "seller_pan": "618958898",
+ "buyer_name": "गीता गुरुङ",
+ "buyer_pan": "111850507",
+ "bill_number": "3493",
+ "date_bs": "2081-03-18",
+ "items": [
+  {
+   "description": "चामल",
+   "quantity": "6",
+   "rate": "1842.00",
+   "amount": "11052.00"
+  },
+  {
+   "description": "कलम",
+   "quantity": "15",
+   "rate": "19.00",
+   "amount": "285.00"
+  }
+ ],
+ "subtotal": "11337.00",
+ "discount": null,
+ "taxable": "11337.00",
+ "vat": "1473.81",
+ "total": "12810.81",
+ "_about": {
+  "layout": "A",
+  "font": "Mangal",
+  "condition": "photo"
+ }
+}

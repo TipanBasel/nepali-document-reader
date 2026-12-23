@@ -1,0 +1,38 @@
+{
+ "seller_name": "श्री गणेश किराना पसल",
+ "seller_pan": "518299909",
+ "buyer_name": "राम बहादुर थापा",
+ "buyer_pan": "122215875",
+ "bill_number": "1038",
+ "date_bs": "2081-09-12",
+ "items": [
+  {
+   "description": "तार",
+   "quantity": "20",
+   "rate": "94.00",
+   "amount": "1880.00"
+  },
+  {
+   "description": "बत्ती",
+   "quantity": "3",
+   "rate": "150.00",
+   "amount": "450.00"
+  },
+  {
+   "description": "तेल",
+   "quantity": "20",
+   "rate": "257.00",
+   "amount": "5140.00"
+  }
+ ],
+ "subtotal": "7470.00",
+ "discount": null,
+ "taxable": "7470.00",
+ "vat": "971.10",
+ "total": "8441.10",
+ "_about": {
+  "layout": "A",
+  "font": "Kokila",
+  "condition": "hard"
+ }
+}

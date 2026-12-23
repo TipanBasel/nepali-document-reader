@@ -1,0 +1,50 @@
+{
+ "seller_name": "श्री गणेश किराना पसल",
+ "seller_pan": "371240328",
+ "buyer_name": "नमुना प्रा. लि.",
+ "buyer_pan": "265648721",
+ "bill_number": "4202",
+ "date_bs": "2082-06-21",
+ "items": [
+  {
+   "description": "चामल",
+   "quantity": "18",
+   "rate": "1857.00",
+   "amount": "33426.00"
+  },
+  {
+   "description": "बत्ती",
+   "quantity": "7",
+   "rate": "148.00",
+   "amount": "1036.00"
+  },
+  {
+   "description": "साबुन",
+   "quantity": "23",
+   "rate": "38.00",
+   "amount": "874.00"
+  },
+  {
+   "description": "तार",
+   "quantity": "3",
+   "rate": "83.00",
+   "amount": "249.00"
+  },
+  {
+   "description": "दाल",
+   "quantity": "19",
+   "rate": "175.00",
+   "amount": "3325.00"
+  }
+ ],
+ "subtotal": "38910.00",
+ "discount": null,
+ "taxable": "38910.00",
+ "vat": "5058.30",
+ "total": "43968.30",
+ "_about": {
+  "layout": "B",
+  "font": "Nirmala UI",
+  "condition": "hard"
+ }
+}

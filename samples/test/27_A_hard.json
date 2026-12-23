@@ -1,0 +1,44 @@
+{
+ "seller_name": "नमुना ट्रेडर्स",
+ "seller_pan": "501856862",
+ "buyer_name": "गीता गुरुङ",
+ "buyer_pan": "210818342",
+ "bill_number": "2203",
+ "date_bs": "2082-07-09",
+ "items": [
+  {
+   "description": "किताब",
+   "quantity": "1",
+   "rate": "458.00",
+   "amount": "458.00"
+  },
+  {
+   "description": "कम्बल",
+   "quantity": "10",
+   "rate": "1676.00",
+   "amount": "16760.00"
+  },
+  {
+   "description": "रङ",
+   "quantity": "7",
+   "rate": "1236.00",
+   "amount": "8652.00"
+  },
+  {
+   "description": "चिया पत्ती",
+   "quantity": "12",
+   "rate": "313.00",
+   "amount": "3756.00"
+  }
+ ],
+ "subtotal": "29626.00",
+ "discount": null,
+ "taxable": "29626.00",
+ "vat": "3851.38",
+ "total": "33477.38",
+ "_about": {
+  "layout": "A",
+  "font": "Kokila",
+  "condition": "hard"
+ }
+}

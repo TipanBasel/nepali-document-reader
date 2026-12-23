@@ -1,0 +1,182 @@
+
+By condition
+  clean          96.0%  (387/403)
+  photo          92.8%  (374/403)
+  hard           88.3%  (377/427)
+
+By layout
+  A              94.9%  (279/294)
+  B              90.8%  (256/282)
+  C              92.9%  (302/325)
+  D              90.7%  (301/332)
+
+By font
+  Sanskrit Text  94.4%  (305/323)
+  Nirmala UI     98.1%  (307/313)
+  Aparajita      77.5%  (237/306)
+  Kokila         99.3%  (289/291)
+
+By field
+  seller_name    95.8%  (46/48)
+  buyer_name     89.6%  (43/48)
+  seller_pan     79.2%  (38/48)
+  buyer_pan      85.4%  (41/48)
+  bill_number    85.4%  (41/48)
+  date_bs       100.0%  (48/48)
+  subtotal       93.8%  (45/48)
+  taxable        91.7%  (44/48)
+  vat            95.8%  (46/48)
+  total          93.8%  (45/48)
+  description    87.9%  (160/182)
+  quantity       96.7%  (176/182)
+  rate           92.9%  (169/182)
+  amount         95.6%  (174/182)
+  discount       88.0%  (22/25)
+
+All fields       92.3%  (1138/1233)
+Bills with every number, date and PAN right: 27/48
+Bills with a wrong number that were sent for review: 20/21
+Correct bills sent for review by mistake: 4/27
+
+08_A_clean.jpg  flagged=True
+   seller_pan: wanted '477425669', got '477427669'
+   buyer_pan: wanted '119113625', got '119113627'
+   rate: wanted '994.00', got '9294.00'
+
+09_B_clean.jpg  flagged=True
+   seller_pan: wanted '349070530', got '349070730'
+
+10_C_clean.jpg  flagged=True
+   seller_pan: wanted '610002548', got '610002748'
+   quantity: wanted '5', got '9'
+   description: wanted 'मह', got 'मढ'
+   rate: wanted '752.00', got '772.00'
+   amount: wanted '1504.00', got '1704.00'
+
+11_D_clean.jpg  flagged=True
+   seller_pan: wanted '488649520', got '488649720'
+   bill_number: wanted '5405', got '7407'
+   subtotal: wanted '36539.00', got '36732.00'
+   taxable: wanted '36539.00', got '36732.00'
+   vat: wanted '4750.07', got '4770.07'
+   rate: wanted '994.00', got '254.00'
+   amount: wanted '2352.00', got '2372.00'
+
+18_C_photo.jpg  flagged=False
+   description: wanted 'फलामे डण्डी', got 'फलामे इण्डी'
+
+19_D_photo.jpg  flagged=True
+   seller_pan: wanted '300484934', got '3004845934'
+
+24_A_photo.jpg  flagged=True
+   discount: wanted '50.00', got '70.00'
+   total: wanted '33459.30', got '33472.30'
+   rate: wanted '997.00', got '297.00'
+   amount: wanted '19940.00', got '19240.00'
+
+25_B_photo.jpg  flagged=True
+   seller_pan: wanted '615659564', got '617679764'
+   buyer_pan: wanted '106095382', got '106097382'
+   bill_number: wanted '5247', got '7247'
+   subtotal: wanted '45815.00', got '47815.00'
+   taxable: wanted '45815.00', got '47815.00'
+   vat: wanted '5955.95', got '5955.55'
+   total: wanted '51770.95', got '71770.97'
+   rate: wanted '99.00', got '25.00'
+   description: wanted 'जुत्ता', got 'जुता'
+   rate: wanted '1953.00', got '1973.00'
+
+26_C_photo.jpg  flagged=True
+   seller_name: wanted 'शुभलाभ जुत्ता घर', got 'शभलाभ जत्ता घर'
+   bill_number: wanted '5125', got '9127'
+   rate: wanted '756.00', got '7576.00'
+   description: wanted 'ढोका', got 'ठोका'
+   rate: wanted '135.00', got '137.00'
+   amount: wanted '405.00', got '4057.00'
+
+27_D_photo.jpg  flagged=True
+   seller_pan: wanted '315270191', got '317270191'
+   bill_number: wanted '4513', got '4713'
+   subtotal: wanted '56549.00', got '56445.00'
+   discount: wanted '100.00', got 'None'
+   taxable: wanted '56449.00', got '56445.00'
+   amount: wanted '562.00', got '762.00'
+   rate: wanted '997.00', got '297.00'
+
+32_A_hard.jpg  flagged=True
+   description: wanted 'फलामे डण्डी', got 'फलामे इण्डी'
+   quantity: wanted '3', got '1'
+
+33_B_hard.jpg  flagged=True
+   seller_name: wanted 'तिलिचो फर्निचर', got 'प्राहकको माय: विष्णु'
+   buyer_name: wanted 'विष्णु खड्का', got 'विच्णु खड्का'
+   seller_pan: wanted '358928247', got '223058133'
+   buyer_pan: wanted '223058133', got 'None'
+   bill_number: wanted '4662', got 'None'
+
+34_C_hard.jpg  flagged=True
+   description: wanted 'जुत्ता', got 'जुता'
+   description: wanted 'ढोका', got 'डोका'
+   quantity: wanted '4', got 'None'
+   description: wanted 'प्लास्टिक बाल्टी', got 'च्गाय्टिक बाल्टी'
+
+35_D_hard.jpg  flagged=True
+   seller_pan: wanted '614919235', got '614019235'
+   description: wanted 'फलामे डण्डी', got 'फलामे इण्डी'
+   description: wanted 'ऐना', got 'एना'
+   description: wanted 'कुर्सी', got 'क्सी'
+   quantity: wanted '7', got '3'
+
+36_A_hard.jpg  flagged=True
+   quantity: wanted '1', got '4'
+
+37_B_hard.jpg  flagged=False
+   total: wanted '159099.48', got '159099'
+   description: wanted 'ढोका', got 'टोका'
+
+38_C_hard.jpg  flagged=True
+   buyer_name: wanted 'ज्ञानोदय विद्यालय', got 'श्ञानोदय विद्यालय'
+   description: wanted 'औषधि', got 'ओषधि'
+
+39_D_hard.jpg  flagged=False
+   description: wanted 'औषधि', got 'ओषधि'
+
+40_A_hard.jpg  flagged=True
+   buyer_name: wanted 'दीपक चौधरी', got 'दीपक चौचरी'
+   taxable: wanted '59900.00', got '55500.00'
+   description: wanted 'झोला', got 'झोता'
+   description: wanted 'मह', got 'मठ'
+   description: wanted 'प्लास्टिक बाल्टी', got 'प्तास्टिक बाल्टी'
+
+41_B_hard.jpg  flagged=True
+   buyer_name: wanted 'दीपक चौधरी', got 'टीपक चौधरी'
+   seller_pan: wanted '484907605', got '484507605'
+   buyer_pan: wanted '250267906', got '250267506'
+   rate: wanted '1159.00', got '1152.00'
+   amount: wanted '19703.00', got '15703.00'
+   description: wanted 'कुर्सी', got 'फुर्सी'
+   rate: wanted '2194.00', got '2154.00'
+
+42_C_hard.jpg  flagged=True
+   buyer_pan: wanted '250819507', got '250815507'
+   bill_number: wanted '5514', got 'कष14'
+   description: wanted 'जुत्ता', got 'जुता'
+   description: wanted 'मह', got 'मठ'
+
+43_D_hard.jpg  flagged=True
+   buyer_name: wanted 'ज्ञानोदय विद्यालय', got 'ज्ञानोदय विद्यालय बित'
+   buyer_pan: wanted '125228437', got '124228437'
+   bill_number: wanted '4395', got '4325'
+   description: wanted 'ढोका', got 'ठोका'
+   rate: wanted '8198.00', got '818.00'
+   amount: wanted '204950.00', got '20450.00'
+   description: wanted 'मह', got 'मठ'
+   quantity: wanted '5', got '9'
+   rate: wanted '1952.00', got '1052.00'
+   amount: wanted '9760.00', got '2760.00'
+
+45_B_hard.jpg  flagged=True
+   discount: wanted '50.00', got '50090'
+
+46_C_hard.jpg  flagged=True
+   buyer_pan: wanted '287157782', got '287105778'

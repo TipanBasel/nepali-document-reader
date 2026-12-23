@@ -1,0 +1,44 @@
+{
+ "seller_name": "हिमाल इलेक्ट्रोनिक्स",
+ "seller_pan": "518582259",
+ "buyer_name": "गीता गुरुङ",
+ "buyer_pan": "283067113",
+ "bill_number": "3381",
+ "date_bs": "2082-10-04",
+ "items": [
+  {
+   "description": "कापी",
+   "quantity": "25",
+   "rate": "55.00",
+   "amount": "1375.00"
+  },
+  {
+   "description": "पङ्खा",
+   "quantity": "18",
+   "rate": "2342.00",
+   "amount": "42156.00"
+  },
+  {
+   "description": "चामल",
+   "quantity": "6",
+   "rate": "1858.00",
+   "amount": "11148.00"
+  },
+  {
+   "description": "साबुन",
+   "quantity": "9",
+   "rate": "45.00",
+   "amount": "405.00"
+  }
+ ],
+ "subtotal": "55084.00",
+ "discount": "100.00",
+ "taxable": "54984.00",
+ "vat": "7147.92",
+ "total": "62131.92",
+ "_about": {
+  "layout": "B",
+  "font": "Mangal",
+  "condition": "clean"
+ }
+}

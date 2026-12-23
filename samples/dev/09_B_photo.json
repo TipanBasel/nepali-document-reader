@@ -1,0 +1,56 @@
+{
+ "seller_name": "अन्नपूर्ण हार्डवेयर",
+ "seller_pan": "423934205",
+ "buyer_name": "सीता शर्मा",
+ "buyer_pan": "280289116",
+ "bill_number": "5648",
+ "date_bs": "2082-12-20",
+ "items": [
+  {
+   "description": "दाल",
+   "quantity": "24",
+   "rate": "185.00",
+   "amount": "4440.00"
+  },
+  {
+   "description": "पङ्खा",
+   "quantity": "14",
+   "rate": "2354.00",
+   "amount": "32956.00"
+  },
+  {
+   "description": "चामल",
+   "quantity": "25",
+   "rate": "1845.00",
+   "amount": "46125.00"
+  },
+  {
+   "description": "किताब",
+   "quantity": "24",
+   "rate": "456.00",
+   "amount": "10944.00"
+  },
+  {
+   "description": "तेल",
+   "quantity": "11",
+   "rate": "266.00",
+   "amount": "2926.00"
+  },
+  {
+   "description": "साबुन",
+   "quantity": "1",
+   "rate": "45.00",
+   "amount": "45.00"
+  }
+ ],
+ "subtotal": "97436.00",
+ "discount": null,
+ "taxable": "97436.00",
+ "vat": "12666.68",
+ "total": "110102.68",
+ "_about": {
+  "layout": "B",
+  "font": "Nirmala UI",
+  "condition": "photo"
+ }
+}

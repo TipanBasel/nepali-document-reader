@@ -1,0 +1,50 @@
+{
+ "seller_name": "लुम्बिनी पुस्तक पसल",
+ "seller_pan": "464286666",
+ "buyer_name": "हरि प्रसाद अधिकारी",
+ "buyer_pan": "190234244",
+ "bill_number": "6687",
+ "date_bs": "2082-06-24",
+ "items": [
+  {
+   "description": "चामल",
+   "quantity": "4",
+   "rate": "1842.00",
+   "amount": "7368.00"
+  },
+  {
+   "description": "साबुन",
+   "quantity": "15",
+   "rate": "38.00",
+   "amount": "570.00"
+  },
+  {
+   "description": "पङ्खा",
+   "quantity": "9",
+   "rate": "2350.00",
+   "amount": "21150.00"
+  },
+  {
+   "description": "कापी",
+   "quantity": "11",
+   "rate": "51.00",
+   "amount": "561.00"
+  },
+  {
+   "description": "तेल",
+   "quantity": "21",
+   "rate": "256.00",
+   "amount": "5376.00"
+  }
+ ],
+ "subtotal": "35025.00",
+ "discount": "100.00",
+ "taxable": "34925.00",
+ "vat": "4540.25",
+ "total": "39465.25",
+ "_about": {
+  "layout": "C",
+  "font": "Mangal",
+  "condition": "clean"
+ }
+}

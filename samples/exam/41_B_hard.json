@@ -1,0 +1,50 @@
+{
+ "seller_name": "कर्णाली अर्गानिक पसल",
+ "seller_pan": "484907605",
+ "buyer_name": "दीपक चौधरी",
+ "buyer_pan": "250267906",
+ "bill_number": "3357",
+ "date_bs": "2081-12-24",
+ "items": [
+  {
+   "description": "घिउ",
+   "quantity": "17",
+   "rate": "1159.00",
+   "amount": "19703.00"
+  },
+  {
+   "description": "ढोका",
+   "quantity": "12",
+   "rate": "8195.00",
+   "amount": "98340.00"
+  },
+  {
+   "description": "कुर्सी",
+   "quantity": "21",
+   "rate": "2194.00",
+   "amount": "46074.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "8",
+   "rate": "422.00",
+   "amount": "3376.00"
+  },
+  {
+   "description": "मिठाई",
+   "quantity": "17",
+   "rate": "643.00",
+   "amount": "10931.00"
+  }
+ ],
+ "subtotal": "178424.00",
+ "discount": "50.00",
+ "taxable": "178374.00",
+ "vat": "23188.62",
+ "total": "201562.62",
+ "_about": {
+  "layout": "B",
+  "font": "Aparajita",
+  "condition": "hard"
+ }
+}

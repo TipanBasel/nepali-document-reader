@@ -1,0 +1,50 @@
+{
+ "seller_name": "शुभलाभ जुत्ता घर",
+ "seller_pan": "329494684",
+ "buyer_name": "विष्णु खड्का",
+ "buyer_pan": "290320473",
+ "bill_number": "4824",
+ "date_bs": "2082-11-23",
+ "items": [
+  {
+   "description": "प्लास्टिक बाल्टी",
+   "quantity": "23",
+   "rate": "282.00",
+   "amount": "6486.00"
+  },
+  {
+   "description": "मह",
+   "quantity": "1",
+   "rate": "877.00",
+   "amount": "877.00"
+  },
+  {
+   "description": "जुत्ता",
+   "quantity": "5",
+   "rate": "1951.00",
+   "amount": "9755.00"
+  },
+  {
+   "description": "घिउ",
+   "quantity": "12",
+   "rate": "1148.00",
+   "amount": "13776.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "24",
+   "rate": "421.00",
+   "amount": "10104.00"
+  }
+ ],
+ "subtotal": "40998.00",
+ "discount": null,
+ "taxable": "40998.00",
+ "vat": "5329.74",
+ "total": "46327.74",
+ "_about": {
+  "layout": "A",
+  "font": "Nirmala UI",
+  "condition": "hard"
+ }
+}

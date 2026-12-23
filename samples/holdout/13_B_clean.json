@@ -1,0 +1,38 @@
+{
+ "seller_name": "कर्णाली अर्गानिक पसल",
+ "seller_pan": "321488517",
+ "buyer_name": "सरस्वती भट्टराई",
+ "buyer_pan": "198478683",
+ "bill_number": "8750",
+ "date_bs": "2081-10-03",
+ "items": [
+  {
+   "description": "मिठाई",
+   "quantity": "4",
+   "rate": "647.00",
+   "amount": "2588.00"
+  },
+  {
+   "description": "झोला",
+   "quantity": "1",
+   "rate": "995.00",
+   "amount": "995.00"
+  },
+  {
+   "description": "प्लास्टिक बाल्टी",
+   "quantity": "3",
+   "rate": "289.00",
+   "amount": "867.00"
+  }
+ ],
+ "subtotal": "4450.00",
+ "discount": "50.00",
+ "taxable": "4400.00",
+ "vat": "572.00",
+ "total": "4972.00",
+ "_about": {
+  "layout": "B",
+  "font": "Aparajita",
+  "condition": "clean"
+ }
+}

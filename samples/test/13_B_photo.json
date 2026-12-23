@@ -1,0 +1,32 @@
+{
+ "seller_name": "फेवा सप्लायर्स",
+ "seller_pan": "532359892",
+ "buyer_name": "एभरेष्ट स्कुल",
+ "buyer_pan": "247492715",
+ "bill_number": "6563",
+ "date_bs": "2082-01-11",
+ "items": [
+  {
+   "description": "तार",
+   "quantity": "13",
+   "rate": "84.00",
+   "amount": "1092.00"
+  },
+  {
+   "description": "पङ्खा",
+   "quantity": "23",
+   "rate": "2359.00",
+   "amount": "54257.00"
+  }
+ ],
+ "subtotal": "55349.00",
+ "discount": "100.00",
+ "taxable": "55249.00",
+ "vat": "7182.37",
+ "total": "62431.37",
+ "_about": {
+  "layout": "B",
+  "font": "Nirmala UI",
+  "condition": "photo"
+ }
+}

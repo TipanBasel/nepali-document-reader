@@ -1,0 +1,50 @@
+{
+ "seller_name": "श्री गणेश किराना पसल",
+ "seller_pan": "436226203",
+ "buyer_name": "हरि प्रसाद अधिकारी",
+ "buyer_pan": "144040836",
+ "bill_number": "5821",
+ "date_bs": "2082-09-28",
+ "items": [
+  {
+   "description": "किताब",
+   "quantity": "2",
+   "rate": "441.00",
+   "amount": "882.00"
+  },
+  {
+   "description": "रङ",
+   "quantity": "21",
+   "rate": "1237.00",
+   "amount": "25977.00"
+  },
+  {
+   "description": "तार",
+   "quantity": "5",
+   "rate": "92.00",
+   "amount": "460.00"
+  },
+  {
+   "description": "साबुन",
+   "quantity": "10",
+   "rate": "38.00",
+   "amount": "380.00"
+  },
+  {
+   "description": "कलम",
+   "quantity": "21",
+   "rate": "23.00",
+   "amount": "483.00"
+  }
+ ],
+ "subtotal": "28182.00",
+ "discount": "100.00",
+ "taxable": "28082.00",
+ "vat": "3650.66",
+ "total": "31732.66",
+ "_about": {
+  "layout": "A",
+  "font": "Nirmala UI",
+  "condition": "clean"
+ }
+}

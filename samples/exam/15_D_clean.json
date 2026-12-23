@@ -1,0 +1,32 @@
+{
+ "seller_name": "मेची ट्रेड सेन्टर",
+ "seller_pan": "606920432",
+ "buyer_name": "दीपक चौधरी",
+ "buyer_pan": "188421359",
+ "bill_number": "8723",
+ "date_bs": "2081-07-01",
+ "items": [
+  {
+   "description": "कुर्सी",
+   "quantity": "23",
+   "rate": "2205.00",
+   "amount": "50715.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "3",
+   "rate": "416.00",
+   "amount": "1248.00"
+  }
+ ],
+ "subtotal": "51963.00",
+ "discount": null,
+ "taxable": "51963.00",
+ "vat": "6755.19",
+ "total": "58718.19",
+ "_about": {
+  "layout": "D",
+  "font": "Kokila",
+  "condition": "clean"
+ }
+}

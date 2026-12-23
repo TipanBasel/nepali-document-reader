@@ -1,0 +1,50 @@
+{
+ "seller_name": "लुम्बिनी पुस्तक पसल",
+ "seller_pan": "584300041",
+ "buyer_name": "सीता शर्मा",
+ "buyer_pan": "129353131",
+ "bill_number": "4164",
+ "date_bs": "2081-07-10",
+ "items": [
+  {
+   "description": "चिया पत्ती",
+   "quantity": "23",
+   "rate": "318.00",
+   "amount": "7314.00"
+  },
+  {
+   "description": "साबुन",
+   "quantity": "4",
+   "rate": "43.00",
+   "amount": "172.00"
+  },
+  {
+   "description": "कम्बल",
+   "quantity": "1",
+   "rate": "1671.00",
+   "amount": "1671.00"
+  },
+  {
+   "description": "चामल",
+   "quantity": "3",
+   "rate": "1853.00",
+   "amount": "5559.00"
+  },
+  {
+   "description": "पङ्खा",
+   "quantity": "9",
+   "rate": "2345.00",
+   "amount": "21105.00"
+  }
+ ],
+ "subtotal": "35821.00",
+ "discount": null,
+ "taxable": "35821.00",
+ "vat": "4656.73",
+ "total": "40477.73",
+ "_about": {
+  "layout": "B",
+  "font": "Utsaah",
+  "condition": "hard"
+ }
+}

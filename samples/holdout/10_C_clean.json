@@ -1,0 +1,44 @@
+{
+ "seller_name": "मेची ट्रेड सेन्टर",
+ "seller_pan": "521214430",
+ "buyer_name": "ज्ञानोदय विद्यालय",
+ "buyer_pan": "166724661",
+ "bill_number": "4849",
+ "date_bs": "2082-02-29",
+ "items": [
+  {
+   "description": "कुर्सी",
+   "quantity": "11",
+   "rate": "2205.00",
+   "amount": "24255.00"
+  },
+  {
+   "description": "ऐना",
+   "quantity": "21",
+   "rate": "757.00",
+   "amount": "15897.00"
+  },
+  {
+   "description": "मह",
+   "quantity": "21",
+   "rate": "878.00",
+   "amount": "18438.00"
+  },
+  {
+   "description": "छाता",
+   "quantity": "20",
+   "rate": "425.00",
+   "amount": "8500.00"
+  }
+ ],
+ "subtotal": "67090.00",
+ "discount": "50.00",
+ "taxable": "67040.00",
+ "vat": "8715.20",
+ "total": "75755.20",
+ "_about": {
+  "layout": "C",
+  "font": "Mangal",
+  "condition": "clean"
+ }
+}

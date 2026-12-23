@@ -1,0 +1,38 @@
+{
+ "seller_name": "सगरमाथा स्टेशनरी",
+ "seller_pan": "535194316",
+ "buyer_name": "राम बहादुर थापा",
+ "buyer_pan": "268343309",
+ "bill_number": "5423",
+ "date_bs": "2081-07-24",
+ "items": [
+  {
+   "description": "तार",
+   "quantity": "23",
+   "rate": "86.00",
+   "amount": "1978.00"
+  },
+  {
+   "description": "बत्ती",
+   "quantity": "7",
+   "rate": "155.00",
+   "amount": "1085.00"
+  },
+  {
+   "description": "किताब",
+   "quantity": "8",
+   "rate": "456.00",
+   "amount": "3648.00"
+  }
+ ],
+ "subtotal": "6711.00",
+ "discount": "100.00",
+ "taxable": "6611.00",
+ "vat": "859.43",
+ "total": "7470.43",
+ "_about": {
+  "layout": "C",
+  "font": "Kokila",
+  "condition": "clean"
+ }
+}

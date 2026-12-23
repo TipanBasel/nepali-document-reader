@@ -1,0 +1,56 @@
+{
+ "seller_name": "जनता कपडा पसल",
+ "seller_pan": "432112599",
+ "buyer_name": "राम बहादुर थापा",
+ "buyer_pan": "158389553",
+ "bill_number": "246",
+ "date_bs": "2082-06-06",
+ "items": [
+  {
+   "description": "चामल",
+   "quantity": "20",
+   "rate": "1854.00",
+   "amount": "37080.00"
+  },
+  {
+   "description": "बत्ती",
+   "quantity": "6",
+   "rate": "152.00",
+   "amount": "912.00"
+  },
+  {
+   "description": "दाल",
+   "quantity": "25",
+   "rate": "172.00",
+   "amount": "4300.00"
+  },
+  {
+   "description": "कापी",
+   "quantity": "10",
+   "rate": "63.00",
+   "amount": "630.00"
+  },
+  {
+   "description": "किताब",
+   "quantity": "8",
+   "rate": "447.00",
+   "amount": "3576.00"
+  },
+  {
+   "description": "तेल",
+   "quantity": "4",
+   "rate": "258.00",
+   "amount": "1032.00"
+  }
+ ],
+ "subtotal": "47530.00",
+ "discount": null,
+ "taxable": "47530.00",
+ "vat": "6178.90",
+ "total": "53708.90",
+ "_about": {
+  "layout": "A",
+  "font": "Kokila",
+  "condition": "clean"
+ }
+}

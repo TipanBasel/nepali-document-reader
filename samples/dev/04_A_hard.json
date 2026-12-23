@@ -1,0 +1,38 @@
+{
+ "seller_name": "अन्नपूर्ण हार्डवेयर",
+ "seller_pan": "353232149",
+ "buyer_name": "सीता शर्मा",
+ "buyer_pan": "150862634",
+ "bill_number": "4590",
+ "date_bs": "2081-07-14",
+ "items": [
+  {
+   "description": "पङ्खा",
+   "quantity": "16",
+   "rate": "2347.00",
+   "amount": "37552.00"
+  },
+  {
+   "description": "चिनी",
+   "quantity": "22",
+   "rate": "102.00",
+   "amount": "2244.00"
+  },
+  {
+   "description": "कलम",
+   "quantity": "24",
+   "rate": "33.00",
+   "amount": "792.00"
+  }
+ ],
+ "subtotal": "40588.00",
+ "discount": null,
+ "taxable": "40588.00",
+ "vat": "5276.44",
+ "total": "45864.44",
+ "_about": {
+  "layout": "A",
+  "font": "Nirmala UI",
+  "condition": "hard"
+ }
+}

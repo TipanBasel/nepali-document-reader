@@ -1,0 +1,38 @@
+{
+ "seller_name": "अन्नपूर्ण हार्डवेयर",
+ "seller_pan": "579940229",
+ "buyer_name": "हरि प्रसाद अधिकारी",
+ "buyer_pan": "109240457",
+ "bill_number": "7071",
+ "date_bs": "2081-08-25",
+ "items": [
+  {
+   "description": "चामल",
+   "quantity": "10",
+   "rate": "1843.00",
+   "amount": "18430.00"
+  },
+  {
+   "description": "दाल",
+   "quantity": "2",
+   "rate": "183.00",
+   "amount": "366.00"
+  },
+  {
+   "description": "सिमेन्ट",
+   "quantity": "3",
+   "rate": "786.00",
+   "amount": "2358.00"
+  }
+ ],
+ "subtotal": "21154.00",
+ "discount": "50.00",
+ "taxable": "21104.00",
+ "vat": "2743.52",
+ "total": "23847.52",
+ "_about": {
+  "layout": "B",
+  "font": "Kokila",
+  "condition": "clean"
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "seller_name": "श्री गणेश किराना पसल",
+ "seller_pan": "509124291",
+ "buyer_name": "गीता गुरुङ",
+ "buyer_pan": "120966476",
+ "bill_number": "8253",
+ "date_bs": "2082-12-07",
+ "items": [
+  {
+   "description": "बत्ती",
+   "quantity": "18",
+   "rate": "141.00",
+   "amount": "2538.00"
+  },
+  {
+   "description": "चिनी",
+   "quantity": "5",
+   "rate": "88.00",
+   "amount": "440.00"
+  },
+  {
+   "description": "कम्बल",
+   "quantity": "4",
+   "rate": "1676.00",
+   "amount": "6704.00"
+  }
+ ],
+ "subtotal": "9682.00",
+ "discount": "50.00",
+ "taxable": "9632.00",
+ "vat": "1252.16",
+ "total": "10884.16",
+ "_about": {
+  "layout": "A",
+  "font": "Utsaah",
+  "condition": "photo"
+ }
+}

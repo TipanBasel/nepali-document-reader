@@ -1,0 +1,32 @@
+{
+ "seller_name": "श्री गणेश किराना पसल",
+ "seller_pan": "356799917",
+ "buyer_name": "नमुना प्रा. लि.",
+ "buyer_pan": "187960736",
+ "bill_number": "555",
+ "date_bs": "2082-09-14",
+ "items": [
+  {
+   "description": "तेल",
+   "quantity": "21",
+   "rate": "269.00",
+   "amount": "5649.00"
+  },
+  {
+   "description": "सिमेन्ट",
+   "quantity": "9",
+   "rate": "774.00",
+   "amount": "6966.00"
+  }
+ ],
+ "subtotal": "12615.00",
+ "discount": null,
+ "taxable": "12615.00",
+ "vat": "1639.95",
+ "total": "14254.95",
+ "_about": {
+  "layout": "C",
+  "font": "Nirmala UI",
+  "condition": "clean"
+ }
+}

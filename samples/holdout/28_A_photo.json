@@ -1,0 +1,38 @@
+{
+ "seller_name": "मेची ट्रेड सेन्टर",
+ "seller_pan": "450742494",
+ "buyer_name": "ज्ञानोदय विद्यालय",
+ "buyer_pan": "185970500",
+ "bill_number": "8514",
+ "date_bs": "2082-08-15",
+ "items": [
+  {
+   "description": "टेबल",
+   "quantity": "12",
+   "rate": "5408.00",
+   "amount": "64896.00"
+  },
+  {
+   "description": "ऐना",
+   "quantity": "2",
+   "rate": "764.00",
+   "amount": "1528.00"
+  },
+  {
+   "description": "फलामे डण्डी",
+   "quantity": "10",
+   "rate": "109.00",
+   "amount": "1090.00"
+  }
+ ],
+ "subtotal": "67514.00",
+ "discount": null,
+ "taxable": "67514.00",
+ "vat": "8776.82",
+ "total": "76290.82",
+ "_about": {
+  "layout": "A",
+  "font": "Nirmala UI",
+  "condition": "photo"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "seller_name": "अन्नपूर्ण हार्डवेयर",
+ "seller_pan": "354451120",
+ "buyer_name": "एभरेष्ट स्कुल",
+ "buyer_pan": "238950708",
+ "bill_number": "8168",
+ "date_bs": "2082-12-10",
+ "items": [
+  {
+   "description": "चिया पत्ती",
+   "quantity": "6",
+   "rate": "329.00",
+   "amount": "1974.00"
+  },
+  {
+   "description": "साबुन",
+   "quantity": "22",
+   "rate": "41.00",
+   "amount": "902.00"
+  },
+  {
+   "description": "कम्बल",
+   "quantity": "7",
+   "rate": "1678.00",
+   "amount": "11746.00"
+  },
+  {
+   "description": "बत्ती",
+   "quantity": "20",
+   "rate": "141.00",
+   "amount": "2820.00"
+  }
+ ],
+ "subtotal": "17442.00",
+ "discount": null,
+ "taxable": "17442.00",
+ "vat": "2267.46",
+ "total": "19709.46",
+ "_about": {
+  "layout": "C",
+  "font": "Nirmala UI",
+  "condition": "photo"
+ }
+}
